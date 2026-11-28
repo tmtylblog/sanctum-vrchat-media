@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T22:03:16.490Z",
+  "generated": "2026-11-28T22:34:17.709Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -16,10 +16,6 @@
   },
   "permissions": {
     "Performer": [
-      {
-        "userId": "usr_1f7ec679-7d13-49c0-9611-d6cb4a531c39",
-        "displayName": "_Oxide"
-      },
       {
         "userId": "usr_c5de53c5-61da-4d19-b942-a9dd14e3343e",
         "displayName": "_Silent"
@@ -71,10 +67,6 @@
       {
         "userId": "usr_959c659f-7086-4b94-830f-7f136a0d85f1",
         "displayName": "Bobby J"
-      },
-      {
-        "userId": "usr_ffc7d2e8-335a-41c1-aaf7-4fc392aea212",
-        "displayName": "Code Jin"
       },
       {
         "userId": "usr_6f516a79-b3b1-4345-bc88-71a5bab77877",
@@ -195,10 +187,6 @@
       {
         "userId": "usr_44eb716d-9e13-4228-a839-14388eda6a10",
         "displayName": "Ｖ xo"
-      },
-      {
-        "userId": "usr_c5ade027-a834-4740-a39f-c9d7562cafb2",
-        "displayName": "vestige_0"
       },
       {
         "userId": "usr_06aebe4f-e50c-46ef-a5d9-9dc6eb62d6d9",
@@ -2547,6 +2535,10 @@
       {
         "userId": "usr_61478e81-2353-40bf-a107-a3f2d4690fdc",
         "displayName": "G-Catz"
+      },
+      {
+        "userId": "usr_4d7a2386-6085-4013-ba6a-bb76ed47badb",
+        "displayName": "Gaming Skoot"
       },
       {
         "userId": "usr_c0f7de09-60c5-4eb0-b6bc-e18a1b873bc4",
