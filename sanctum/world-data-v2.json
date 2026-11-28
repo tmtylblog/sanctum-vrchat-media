@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-28T17:52:27.848Z",
-  "revision": 1795888347,
+  "generatedAt": "2026-11-28T17:53:52.436Z",
+  "revision": 1795888432,
   "hash": {
     "saltVersion": "default"
   },
@@ -4132,8 +4132,8 @@
   },
   "vods": [],
   "worldControl": {
-    "v": 441,
-    "ts": "2026-11-28T17:51:40.779Z",
+    "v": 442,
+    "ts": "2026-11-28T17:53:50.458Z",
     "doors": {
       "frontDoor": false,
       "reactorDoor": false,
@@ -4143,7 +4143,7 @@
     "toggles": {
       "lunetteMain": false,
       "lunetteSide1": false,
-      "lunetteSide2": true,
+      "lunetteSide2": false,
       "aux1": false,
       "aux2": false,
       "aux3": false,
