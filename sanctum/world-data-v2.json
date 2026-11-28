@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-28T17:54:50.151Z",
-  "revision": 1795888490,
+  "generatedAt": "2026-11-28T18:24:11.586Z",
+  "revision": 1795890251,
   "hash": {
     "saltVersion": "default"
   },
@@ -747,6 +747,7 @@
     ],
     "World Operator": [
       "035e00134eacb1c0",
+      "03dd20ab7e97facf",
       "058a07981462faa2",
       "06b29a32efa6de5b",
       "32c9f3b5d2b4fe16",
@@ -1511,6 +1512,7 @@
     ],
     "World Operator": [
       "049dad8ba856b53c",
+      "0b472e946db6f1da",
       "126840dcb268c254",
       "1b15e3b82b9d7272",
       "2152f9fb6fe55731",
@@ -1560,6 +1562,7 @@
       "EveningSleepy",
       "flowersoul-",
       "furedy",
+      "G-Catz",
       "Hackebein",
       "Ironstrom",
       "ItsRiko",
@@ -4132,8 +4135,8 @@
   },
   "vods": [],
   "worldControl": {
-    "v": 443,
-    "ts": "2026-11-28T17:54:03.636Z",
+    "v": 444,
+    "ts": "2026-11-28T17:57:58.618Z",
     "doors": {
       "frontDoor": false,
       "reactorDoor": false,
