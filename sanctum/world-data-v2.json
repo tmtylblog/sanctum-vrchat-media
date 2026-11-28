@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-28T21:26:21.702Z",
-  "revision": 1795901181,
+  "generatedAt": "2026-11-28T21:39:06.546Z",
+  "revision": 1795901946,
   "hash": {
     "saltVersion": "default"
   },
@@ -4150,8 +4150,8 @@
   },
   "vods": [],
   "worldControl": {
-    "v": 452,
-    "ts": "2026-11-28T21:26:19.599Z",
+    "v": 453,
+    "ts": "2026-11-28T21:39:04.200Z",
     "doors": {
       "frontDoor": false,
       "reactorDoor": false,
@@ -4185,8 +4185,8 @@
     "virtuaMotionTracking": [
       {
         "role": "dj1",
-        "username": null,
-        "puppetId": null
+        "username": "vestige_0",
+        "puppetId": 1
       },
       {
         "role": "dj2",
