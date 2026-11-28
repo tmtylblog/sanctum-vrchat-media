@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-28T22:03:18.308Z",
-  "revision": 1795903398,
+  "generatedAt": "2026-11-28T22:34:19.710Z",
+  "revision": 1795905259,
   "hash": {
     "saltVersion": "default"
   },
@@ -755,6 +755,7 @@
       "06b29a32efa6de5b",
       "32c9f3b5d2b4fe16",
       "35338534e301671f",
+      "47a9426594193db8",
       "4e6c0c85a5fcdfa1",
       "54d93bc12a80de40",
       "735a8d46c9aed90c",
@@ -1523,6 +1524,7 @@
       "1b15e3b82b9d7272",
       "2152f9fb6fe55731",
       "30a193d23dacfc6c",
+      "33b96b39ee8c80ff",
       "36f612964fe9efaa",
       "546a1e2bdf8fa918",
       "5577ed6a33687434",
@@ -1547,7 +1549,6 @@
       "〔レン〕"
     ],
     "Performer": [
-      "_Oxide",
       "_Silent",
       "【data】",
       "〔レン〕",
@@ -1561,7 +1562,6 @@
       "AyyyyRik",
       "beesha",
       "Bobby J",
-      "Code Jin",
       "DashVR",
       "De5t1ny_vr",
       "EllieXY",
@@ -1592,7 +1592,6 @@
       "tama_renko",
       "Tsuyu_fan13",
       "Ｖ xo",
-      "vestige_0",
       "Vesturo",
       "Xee Xee",
       "Xyare",
