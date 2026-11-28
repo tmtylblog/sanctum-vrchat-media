@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T16:53:31.452Z",
+  "generated": "2026-11-28T16:56:08.391Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -6980,8 +6980,8 @@
   },
   "vods": [],
   "worldControl": {
-    "v": 434,
-    "ts": "2026-11-28T16:52:46.157Z",
+    "v": 435,
+    "ts": "2026-11-28T16:56:08.193Z",
     "doors": {
       "frontDoor": false,
       "reactorDoor": false,
@@ -6998,9 +6998,9 @@
       "aux4": false,
       "aux5": false
     },
-    "eventActive": true,
-    "venue": 2,
-    "venueName": "Lunette",
+    "eventActive": false,
+    "venue": null,
+    "venueName": null,
     "loadedVenues": [
       "Tribune",
       "Chapel",
@@ -7016,32 +7016,32 @@
       {
         "role": "dj1",
         "username": null,
-        "puppetId": 0
+        "puppetId": null
       },
       {
         "role": "dj2",
         "username": null,
-        "puppetId": 0
+        "puppetId": null
       },
       {
         "role": "dancer1",
         "username": null,
-        "puppetId": 0
+        "puppetId": null
       },
       {
         "role": "dancer2",
         "username": null,
-        "puppetId": 0
+        "puppetId": null
       },
       {
         "role": "dancer3",
         "username": null,
-        "puppetId": 0
+        "puppetId": null
       },
       {
         "role": "dancer4",
         "username": null,
-        "puppetId": 0
+        "puppetId": null
       }
     ]
   }
