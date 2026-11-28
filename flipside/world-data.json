@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T18:24:28.189Z",
+  "generated": "2026-11-28T21:00:33.706Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -1981,6 +1981,10 @@
         "displayName": "volo volo"
       },
       {
+        "userId": "usr_be9b08ff-e37c-4f4c-935a-98b4f5aa8e4b",
+        "displayName": "Warrior_II"
+      },
+      {
         "userId": "usr_a6f7f858-46a1-4219-9183-d69600032aed",
         "displayName": "Weisz"
       },
@@ -2063,6 +2067,10 @@
       {
         "userId": "usr_9d6b078c-fd46-45d9-9b2c-147409104c9d",
         "displayName": "yuno_ゆうの"
+      },
+      {
+        "userId": "usr_5d9d255e-bfca-4571-a8be-53ca6c2786e8",
+        "displayName": "Zeiven"
       },
       {
         "userId": "usr_3a6afa88-221f-40e9-a109-af88d84065fa",
@@ -3101,6 +3109,10 @@
         "displayName": "Twilo"
       },
       {
+        "userId": "usr_dea2b314-a7f9-4868-a56b-fe7fac9eb000",
+        "displayName": "Utena222"
+      },
+      {
         "userId": "usr_44eb716d-9e13-4228-a839-14388eda6a10",
         "displayName": "Ｖ xo"
       },
@@ -3593,6 +3605,10 @@
         "displayName": "Twilo"
       },
       {
+        "userId": "usr_dea2b314-a7f9-4868-a56b-fe7fac9eb000",
+        "displayName": "Utena222"
+      },
+      {
         "userId": "usr_44eb716d-9e13-4228-a839-14388eda6a10",
         "displayName": "Ｖ xo"
       },
@@ -4081,6 +4097,10 @@
       {
         "userId": "usr_0242af88-991d-43be-9ed7-bf9d8c5bb097",
         "displayName": "Twilo"
+      },
+      {
+        "userId": "usr_dea2b314-a7f9-4868-a56b-fe7fac9eb000",
+        "displayName": "Utena222"
       },
       {
         "userId": "usr_44eb716d-9e13-4228-a839-14388eda6a10",
@@ -4859,6 +4879,10 @@
         "displayName": "Twilo"
       },
       {
+        "userId": "usr_dea2b314-a7f9-4868-a56b-fe7fac9eb000",
+        "displayName": "Utena222"
+      },
+      {
         "userId": "usr_44eb716d-9e13-4228-a839-14388eda6a10",
         "displayName": "Ｖ xo"
       },
@@ -5347,6 +5371,10 @@
       {
         "userId": "usr_0242af88-991d-43be-9ed7-bf9d8c5bb097",
         "displayName": "Twilo"
+      },
+      {
+        "userId": "usr_dea2b314-a7f9-4868-a56b-fe7fac9eb000",
+        "displayName": "Utena222"
       },
       {
         "userId": "usr_44eb716d-9e13-4228-a839-14388eda6a10",
