@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T13:06:01.749Z",
+  "generated": "2026-11-28T16:30:20.314Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -403,6 +403,10 @@
       {
         "userId": "usr_10a296de-8e81-4636-a3a8-2e8759f537f6",
         "displayName": "_Gehenna_"
+      },
+      {
+        "userId": "usr_791f1452-db4e-4262-874a-43f773103f9f",
+        "displayName": "_LILIM_"
       },
       {
         "userId": "usr_ab8f39de-b1b5-43ea-8c39-9e94c02c6720",
@@ -1283,10 +1287,6 @@
       {
         "userId": "usr_86831e72-1ab0-46d3-84f9-07046363fc15",
         "displayName": "Laika`"
-      },
-      {
-        "userId": "usr_791f1452-db4e-4262-874a-43f773103f9f",
-        "displayName": "Lavenderlustvr"
       },
       {
         "userId": "usr_99acc004-fc49-4263-b2ff-def9b1387989",
@@ -2737,6 +2737,10 @@
     ],
     "Supporter": [
       {
+        "userId": "usr_791f1452-db4e-4262-874a-43f773103f9f",
+        "displayName": "_LILIM_"
+      },
+      {
         "userId": "usr_c5de53c5-61da-4d19-b942-a9dd14e3343e",
         "displayName": "_Silent"
       },
@@ -2975,10 +2979,6 @@
       {
         "userId": "usr_6e20239e-efd3-4327-971e-1007cd8ab9a9",
         "displayName": "La Chevre"
-      },
-      {
-        "userId": "usr_791f1452-db4e-4262-874a-43f773103f9f",
-        "displayName": "Lavenderlustvr"
       },
       {
         "userId": "usr_99acc004-fc49-4263-b2ff-def9b1387989",
@@ -3229,6 +3229,10 @@
   "supporters": {
     "entrySystemRecognition": [
       {
+        "userId": "usr_791f1452-db4e-4262-874a-43f773103f9f",
+        "displayName": "_LILIM_"
+      },
+      {
         "userId": "usr_c5de53c5-61da-4d19-b942-a9dd14e3343e",
         "displayName": "_Silent"
       },
@@ -3467,10 +3471,6 @@
       {
         "userId": "usr_6e20239e-efd3-4327-971e-1007cd8ab9a9",
         "displayName": "La Chevre"
-      },
-      {
-        "userId": "usr_791f1452-db4e-4262-874a-43f773103f9f",
-        "displayName": "Lavenderlustvr"
       },
       {
         "userId": "usr_99acc004-fc49-4263-b2ff-def9b1387989",
@@ -3719,6 +3719,10 @@
     ],
     "terminalNameInclusion": [
       {
+        "userId": "usr_791f1452-db4e-4262-874a-43f773103f9f",
+        "displayName": "_LILIM_"
+      },
+      {
         "userId": "usr_c5de53c5-61da-4d19-b942-a9dd14e3343e",
         "displayName": "_Silent"
       },
@@ -3957,10 +3961,6 @@
       {
         "userId": "usr_6e20239e-efd3-4327-971e-1007cd8ab9a9",
         "displayName": "La Chevre"
-      },
-      {
-        "userId": "usr_791f1452-db4e-4262-874a-43f773103f9f",
-        "displayName": "Lavenderlustvr"
       },
       {
         "userId": "usr_99acc004-fc49-4263-b2ff-def9b1387989",
@@ -4495,6 +4495,10 @@
     ],
     "privatePenthouseSpawn": [
       {
+        "userId": "usr_791f1452-db4e-4262-874a-43f773103f9f",
+        "displayName": "_LILIM_"
+      },
+      {
         "userId": "usr_c5de53c5-61da-4d19-b942-a9dd14e3343e",
         "displayName": "_Silent"
       },
@@ -4733,10 +4737,6 @@
       {
         "userId": "usr_6e20239e-efd3-4327-971e-1007cd8ab9a9",
         "displayName": "La Chevre"
-      },
-      {
-        "userId": "usr_791f1452-db4e-4262-874a-43f773103f9f",
-        "displayName": "Lavenderlustvr"
       },
       {
         "userId": "usr_99acc004-fc49-4263-b2ff-def9b1387989",
@@ -4985,6 +4985,10 @@
     ],
     "performanceVodAccess": [
       {
+        "userId": "usr_791f1452-db4e-4262-874a-43f773103f9f",
+        "displayName": "_LILIM_"
+      },
+      {
         "userId": "usr_c5de53c5-61da-4d19-b942-a9dd14e3343e",
         "displayName": "_Silent"
       },
@@ -5223,10 +5227,6 @@
       {
         "userId": "usr_6e20239e-efd3-4327-971e-1007cd8ab9a9",
         "displayName": "La Chevre"
-      },
-      {
-        "userId": "usr_791f1452-db4e-4262-874a-43f773103f9f",
-        "displayName": "Lavenderlustvr"
       },
       {
         "userId": "usr_99acc004-fc49-4263-b2ff-def9b1387989",
