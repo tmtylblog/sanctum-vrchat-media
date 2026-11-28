@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-28T18:24:11.586Z",
-  "revision": 1795890251,
+  "generatedAt": "2026-11-28T20:27:46.402Z",
+  "revision": 1795897666,
   "hash": {
     "saltVersion": "default"
   },
@@ -4135,8 +4135,8 @@
   },
   "vods": [],
   "worldControl": {
-    "v": 444,
-    "ts": "2026-11-28T17:57:58.618Z",
+    "v": 445,
+    "ts": "2026-11-28T20:27:43.967Z",
     "doors": {
       "frontDoor": false,
       "reactorDoor": false,
@@ -4154,8 +4154,8 @@
       "aux5": false
     },
     "eventActive": true,
-    "venue": 2,
-    "venueName": "Lunette",
+    "venue": 1,
+    "venueName": "Chapel",
     "loadedVenues": [
       "Tribune",
       "Chapel",
