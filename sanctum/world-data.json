@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T21:15:59.661Z",
+  "generated": "2026-11-28T21:20:12.170Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -7016,8 +7016,8 @@
   },
   "vods": [],
   "worldControl": {
-    "v": 450,
-    "ts": "2026-11-28T21:15:59.439Z",
+    "v": 451,
+    "ts": "2026-11-28T21:20:12.001Z",
     "doors": {
       "frontDoor": false,
       "reactorDoor": false,
@@ -7034,9 +7034,9 @@
       "aux4": false,
       "aux5": false
     },
-    "eventActive": true,
-    "venue": 3,
-    "venueName": "Great Room",
+    "eventActive": false,
+    "venue": null,
+    "venueName": null,
     "loadedVenues": [
       "Tribune",
       "Chapel",
