@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T23:19:21.410Z",
+  "generated": "2026-11-28T23:31:38.288Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -7012,8 +7012,8 @@
   },
   "vods": [],
   "worldControl": {
-    "v": 460,
-    "ts": "2026-11-28T23:19:21.247Z",
+    "v": 461,
+    "ts": "2026-11-28T23:31:30.632Z",
     "doors": {
       "frontDoor": true,
       "reactorDoor": true,
@@ -7047,7 +7047,7 @@
     "virtuaMotionTracking": [
       {
         "role": "dj1",
-        "username": "vestige_0",
+        "username": "Code Jin",
         "puppetId": 1
       },
       {
