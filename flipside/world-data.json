@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T16:30:34.851Z",
+  "generated": "2026-11-28T18:24:28.189Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -83,6 +83,10 @@
       {
         "userId": "usr_70cb0794-431f-4a3b-aca2-6ba94221f9cf",
         "displayName": "furedy"
+      },
+      {
+        "userId": "usr_61478e81-2353-40bf-a107-a3f2d4690fdc",
+        "displayName": "G-Catz"
       },
       {
         "userId": "usr_40be82e7-f7d5-4548-b314-3fc7b26d22ee",
@@ -2483,6 +2487,10 @@
       {
         "userId": "usr_f48a23e4-098f-4e18-b06f-110ddd2bb54b",
         "displayName": "domebot2-aggregator b54b"
+      },
+      {
+        "userId": "usr_61478e81-2353-40bf-a107-a3f2d4690fdc",
+        "displayName": "G-Catz"
       },
       {
         "userId": "usr_c0f7de09-60c5-4eb0-b6bc-e18a1b873bc4",
