@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-29T03:30:21.198Z",
-  "revision": 1795923021,
+  "generatedAt": "2026-11-29T03:31:58.614Z",
+  "revision": 1795923118,
   "hash": {
     "saltVersion": "default"
   },
@@ -43,6 +43,7 @@
     ],
     "Moderator": [
       "06b29a32efa6de5b",
+      "47a9426594193db8",
       "4e6c0c85a5fcdfa1",
       "735a8d46c9aed90c",
       "7c29d434d736dced",
@@ -820,6 +821,7 @@
       "2152f9fb6fe55731",
       "28c74159219e6b26",
       "30a193d23dacfc6c",
+      "33b96b39ee8c80ff",
       "546a1e2bdf8fa918",
       "5577ed6a33687434",
       "7256434c5ccf3d1f",
@@ -1568,6 +1570,7 @@
       "AyyyyRik",
       "beesha",
       "Bobby J",
+      "Code Jin",
       "DashVR",
       "De5t1ny_vr",
       "EllieXY",
