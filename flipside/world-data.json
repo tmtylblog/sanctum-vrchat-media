@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T03:30:34.115Z",
+  "generated": "2026-11-29T10:00:52.584Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -1523,6 +1523,10 @@
       {
         "userId": "usr_cf279939-6e33-4ae0-af78-db109cef7817",
         "displayName": "Nerosun"
+      },
+      {
+        "userId": "usr_0ff962a5-8442-46f0-872d-0d0e92c8ce56",
+        "displayName": "NeroticCat"
       },
       {
         "userId": "usr_3a10d435-d3ab-4982-828b-ac18aa093396",
