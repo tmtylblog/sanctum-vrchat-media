@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-29T10:00:34.549Z",
-  "revision": 1795946434,
+  "generatedAt": "2026-11-29T16:30:22.442Z",
+  "revision": 1795969822,
   "hash": {
     "saltVersion": "default"
   },
@@ -289,6 +289,7 @@
       "431eed09a21bf942",
       "439eb9999d5c21f9",
       "43dc9f2c01a38c3c",
+      "447ecdea218a78b8",
       "455c6ead6cfc790e",
       "45604288b2a812ec",
       "4611a7abf6520305",
@@ -579,6 +580,7 @@
       "d943f918cd6e48e4",
       "d956110aa025adc1",
       "d9fff65eb971c3ec",
+      "da30fb25e87b3b48",
       "dabd36d9a4f7b1da",
       "de020ed2696e1356",
       "de70f200a8b8bdeb",
@@ -588,6 +590,7 @@
       "df49554175ed5fdc",
       "e06b34660f5216ec",
       "e0b3ba0e69cbbf8e",
+      "e1eac472bfd0e0c1",
       "e1f1c1397cd1381a",
       "e2243c5b4d1805aa",
       "e277833f39fe5f4f",
@@ -1089,6 +1092,7 @@
       "4b4c2468e345c1d7",
       "4b500fa324dd36dd",
       "4c62c2c050cd9819",
+      "4c7cdf97727ce3db",
       "4d7815654757d833",
       "4e0de2a01c0562a1",
       "4e983fc1d58a9dc0",
@@ -1119,6 +1123,7 @@
       "58a7a2ff063fea2c",
       "59ae38d5008f816c",
       "5a9cc894c4726187",
+      "5aad86ec1a6ccd13",
       "5ac250f81c7b7efc",
       "5ac3d1f7eb3f6e99",
       "5c151ec94f023c33",
@@ -1400,6 +1405,7 @@
       "fe33cfba5d10a9d8",
       "fe4e9137de169976",
       "ff1d9703a7afbcfd",
+      "ff3d403ebd2a5d79",
       "ffa0e47e4e66b93f"
     ],
     "Supporter": [
