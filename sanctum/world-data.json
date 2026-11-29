@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T00:20:59.829Z",
+  "generated": "2026-11-29T01:30:35.328Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -7016,11 +7016,11 @@
   },
   "vods": [],
   "worldControl": {
-    "v": 464,
-    "ts": "2026-11-29T00:20:59.603Z",
+    "v": 465,
+    "ts": "2026-11-29T01:30:35.128Z",
     "doors": {
-      "frontDoor": true,
-      "reactorDoor": true,
+      "frontDoor": false,
+      "reactorDoor": false,
       "reactorShielding": false,
       "domeEntrySequence": false
     },
@@ -7034,9 +7034,9 @@
       "aux4": false,
       "aux5": false
     },
-    "eventActive": true,
-    "venue": 7,
-    "venueName": "Altar",
+    "eventActive": false,
+    "venue": null,
+    "venueName": null,
     "loadedVenues": [
       "Tribune",
       "Chapel",
@@ -7051,8 +7051,8 @@
     "virtuaMotionTracking": [
       {
         "role": "dj1",
-        "username": "_Oxide",
-        "puppetId": 1
+        "username": null,
+        "puppetId": null
       },
       {
         "role": "dj2",
