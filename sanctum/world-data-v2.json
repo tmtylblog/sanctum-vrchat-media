@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-29T00:21:01.940Z",
-  "revision": 1795911661,
+  "generatedAt": "2026-11-29T01:30:37.256Z",
+  "revision": 1795915837,
   "hash": {
     "saltVersion": "default"
   },
@@ -4153,11 +4153,11 @@
   },
   "vods": [],
   "worldControl": {
-    "v": 464,
-    "ts": "2026-11-29T00:20:59.603Z",
+    "v": 465,
+    "ts": "2026-11-29T01:30:35.128Z",
     "doors": {
-      "frontDoor": true,
-      "reactorDoor": true,
+      "frontDoor": false,
+      "reactorDoor": false,
       "reactorShielding": false,
       "domeEntrySequence": false
     },
@@ -4171,9 +4171,9 @@
       "aux4": false,
       "aux5": false
     },
-    "eventActive": true,
-    "venue": 7,
-    "venueName": "Altar",
+    "eventActive": false,
+    "venue": null,
+    "venueName": null,
     "loadedVenues": [
       "Tribune",
       "Chapel",
@@ -4188,8 +4188,8 @@
     "virtuaMotionTracking": [
       {
         "role": "dj1",
-        "username": "_Oxide",
-        "puppetId": 1
+        "username": null,
+        "puppetId": null
       },
       {
         "role": "dj2",
