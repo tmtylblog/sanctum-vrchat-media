@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T10:00:32.546Z",
+  "generated": "2026-11-29T16:30:19.986Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -1661,6 +1661,10 @@
         "displayName": "Pidge_Streams"
       },
       {
+        "userId": "usr_ba331ebb-0858-456c-ae4a-66a36b307189",
+        "displayName": "pirmin6"
+      },
+      {
         "userId": "usr_cd102895-8bbe-430c-b62d-b04ab77961f4",
         "displayName": "Polygonist"
       },
@@ -1771,6 +1775,10 @@
       {
         "userId": "usr_ea62353f-8f41-4dfd-b9cc-3c9bbae14216",
         "displayName": "SaturdaysAreForTheBoys"
+      },
+      {
+        "userId": "usr_4a921b91-b993-42fa-b608-84364c2f04ab",
+        "displayName": "SavoyYurk"
       },
       {
         "userId": "usr_aeffe7cc-d086-4930-89a8-1d7f7a7d2cb8",
@@ -1971,6 +1979,10 @@
       {
         "userId": "usr_0eb6978c-625c-4b4e-aa79-389af7653d87",
         "displayName": "TUNETECZ"
+      },
+      {
+        "userId": "S82TP0gVTX",
+        "displayName": "Tutti"
       },
       {
         "userId": "usr_0242af88-991d-43be-9ed7-bf9d8c5bb097",
