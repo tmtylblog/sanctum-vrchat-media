@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-29T23:00:30.086Z",
-  "revision": 1795993230,
+  "generatedAt": "2026-11-30T01:10:02.570Z",
+  "revision": 1796001002,
   "hash": {
     "saltVersion": "default"
   },
@@ -4168,8 +4168,8 @@
   },
   "vods": [],
   "worldControl": {
-    "v": 467,
-    "ts": "2026-11-29T22:05:32.135Z",
+    "v": 468,
+    "ts": "2026-11-30T01:10:00.105Z",
     "doors": {
       "frontDoor": false,
       "reactorDoor": false,
@@ -4177,7 +4177,7 @@
       "domeEntrySequence": false
     },
     "toggles": {
-      "lunetteMain": true,
+      "lunetteMain": false,
       "lunetteSide1": false,
       "lunetteSide2": false,
       "aux1": false,
@@ -4186,9 +4186,9 @@
       "aux4": false,
       "aux5": false
     },
-    "eventActive": true,
-    "venue": 0,
-    "venueName": "Tribune",
+    "eventActive": false,
+    "venue": null,
+    "venueName": null,
     "loadedVenues": [
       "Tribune",
       "Chapel",
