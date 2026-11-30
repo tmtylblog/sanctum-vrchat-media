@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-30T02:12:04.141Z",
-  "revision": 1796004724,
+  "generatedAt": "2026-11-30T02:15:17.698Z",
+  "revision": 1796004917,
   "hash": {
     "saltVersion": "default"
   },
@@ -4168,8 +4168,8 @@
   },
   "vods": [],
   "worldControl": {
-    "v": 471,
-    "ts": "2026-11-30T02:12:01.167Z",
+    "v": 472,
+    "ts": "2026-11-30T02:15:14.961Z",
     "doors": {
       "frontDoor": false,
       "reactorDoor": false,
@@ -4187,8 +4187,8 @@
       "aux5": false
     },
     "eventActive": true,
-    "venue": 7,
-    "venueName": "Altar",
+    "venue": 5,
+    "venueName": "Reactor",
     "loadedVenues": [
       "Tribune",
       "Chapel",
