@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T19:21:11.426Z",
+  "generated": "2026-11-30T19:26:19.629Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -167,6 +167,10 @@
       {
         "userId": "usr_fb022c9b-3d0b-40b7-a5bb-b903551d541a",
         "displayName": "rei_reika"
+      },
+      {
+        "userId": "usr_fdc56282-1712-4e2a-a15c-afe5b6e40e23",
+        "displayName": "SillyStitches"
       },
       {
         "userId": "usr_cf6c438f-778b-469c-9621-be9d7616e625",
@@ -2483,6 +2487,10 @@
         "displayName": "SANCTUM_STUDIO"
       },
       {
+        "userId": "usr_fdc56282-1712-4e2a-a15c-afe5b6e40e23",
+        "displayName": "SillyStitches"
+      },
+      {
         "userId": "usr_cf6c438f-778b-469c-9621-be9d7616e625",
         "displayName": "SladeDaCat"
       },
@@ -2745,6 +2753,10 @@
       {
         "userId": "usr_fb022c9b-3d0b-40b7-a5bb-b903551d541a",
         "displayName": "rei_reika"
+      },
+      {
+        "userId": "usr_fdc56282-1712-4e2a-a15c-afe5b6e40e23",
+        "displayName": "SillyStitches"
       },
       {
         "userId": "usr_e9217838-7cd9-4475-9e55-36cf58896cca",
@@ -4503,6 +4515,10 @@
       {
         "userId": "usr_8b2b2aab-1604-4a91-88c9-db39c42d7c41",
         "displayName": "SANCTUM_STUDIO"
+      },
+      {
+        "userId": "usr_fdc56282-1712-4e2a-a15c-afe5b6e40e23",
+        "displayName": "SillyStitches"
       },
       {
         "userId": "usr_cf6c438f-778b-469c-9621-be9d7616e625",
