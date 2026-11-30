@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T02:44:06.517Z",
+  "generated": "2026-11-30T05:30:43.524Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -1193,6 +1193,10 @@
         "displayName": "KaiserBread"
       },
       {
+        "userId": "usr_3369bbf3-0379-43f0-a9d4-c6f7f44f1d60",
+        "displayName": "Kakashi ®"
+      },
+      {
         "userId": "usr_74667ca1-b78e-4971-9029-c54bb4dde7e6",
         "displayName": "KANISAN14"
       },
@@ -1623,6 +1627,10 @@
       {
         "userId": "usr_c5a7f8c6-42dd-49e1-9aa1-690aed2d71e4",
         "displayName": "OnlyMutes"
+      },
+      {
+        "userId": "usr_c223848b-cef4-4923-8981-59f5bce5ba05",
+        "displayName": "ønɏx"
       },
       {
         "userId": "usr_edd89223-2c4c-4092-9ff0-0bf4f2d56f08",
@@ -3049,6 +3057,10 @@
         "displayName": "magictwin"
       },
       {
+        "userId": "usr_656871b2-9c99-4dbd-a3aa-2a85fc720889",
+        "displayName": "Martinoz"
+      },
+      {
         "userId": "usr_20440d0b-9a96-4eaf-8b05-58d48a803b21",
         "displayName": "Maru-17"
       },
@@ -3545,6 +3557,10 @@
         "displayName": "magictwin"
       },
       {
+        "userId": "usr_656871b2-9c99-4dbd-a3aa-2a85fc720889",
+        "displayName": "Martinoz"
+      },
+      {
         "userId": "usr_20440d0b-9a96-4eaf-8b05-58d48a803b21",
         "displayName": "Maru-17"
       },
@@ -4037,6 +4053,10 @@
       {
         "userId": "usr_8fe413cf-e998-4ec7-b91b-66c799ffbd94",
         "displayName": "magictwin"
+      },
+      {
+        "userId": "usr_656871b2-9c99-4dbd-a3aa-2a85fc720889",
+        "displayName": "Martinoz"
       },
       {
         "userId": "usr_20440d0b-9a96-4eaf-8b05-58d48a803b21",
@@ -4819,6 +4839,10 @@
         "displayName": "magictwin"
       },
       {
+        "userId": "usr_656871b2-9c99-4dbd-a3aa-2a85fc720889",
+        "displayName": "Martinoz"
+      },
+      {
         "userId": "usr_20440d0b-9a96-4eaf-8b05-58d48a803b21",
         "displayName": "Maru-17"
       },
@@ -5311,6 +5335,10 @@
       {
         "userId": "usr_8fe413cf-e998-4ec7-b91b-66c799ffbd94",
         "displayName": "magictwin"
+      },
+      {
+        "userId": "usr_656871b2-9c99-4dbd-a3aa-2a85fc720889",
+        "displayName": "Martinoz"
       },
       {
         "userId": "usr_20440d0b-9a96-4eaf-8b05-58d48a803b21",
