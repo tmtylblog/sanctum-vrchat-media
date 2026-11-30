@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-30T01:10:02.570Z",
-  "revision": 1796001002,
+  "generatedAt": "2026-11-30T01:27:13.086Z",
+  "revision": 1796002033,
   "hash": {
     "saltVersion": "default"
   },
@@ -4168,8 +4168,8 @@
   },
   "vods": [],
   "worldControl": {
-    "v": 468,
-    "ts": "2026-11-30T01:10:00.105Z",
+    "v": 469,
+    "ts": "2026-11-30T01:27:10.117Z",
     "doors": {
       "frontDoor": false,
       "reactorDoor": false,
@@ -4186,9 +4186,9 @@
       "aux4": false,
       "aux5": false
     },
-    "eventActive": false,
-    "venue": null,
-    "venueName": null,
+    "eventActive": true,
+    "venue": 0,
+    "venueName": "Tribune",
     "loadedVenues": [
       "Tribune",
       "Chapel",
