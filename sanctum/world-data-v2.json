@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-01T01:25:24.351Z",
-  "revision": 1796088324,
+  "generatedAt": "2026-12-01T07:12:49.757Z",
+  "revision": 1796109169,
   "hash": {
     "saltVersion": "default"
   },
@@ -4203,10 +4203,10 @@
   },
   "vods": [],
   "worldControl": {
-    "v": 481,
-    "ts": "2026-11-30T19:21:11.202Z",
+    "v": 482,
+    "ts": "2026-12-01T07:12:47.278Z",
     "doors": {
-      "frontDoor": false,
+      "frontDoor": true,
       "reactorDoor": false,
       "reactorShielding": false,
       "domeEntrySequence": false
