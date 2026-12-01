@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T01:25:22.214Z",
+  "generated": "2026-12-01T07:12:47.550Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -7116,10 +7116,10 @@
   },
   "vods": [],
   "worldControl": {
-    "v": 481,
-    "ts": "2026-11-30T19:21:11.202Z",
+    "v": 482,
+    "ts": "2026-12-01T07:12:47.278Z",
     "doors": {
-      "frontDoor": false,
+      "frontDoor": true,
       "reactorDoor": false,
       "reactorShielding": false,
       "domeEntrySequence": false
