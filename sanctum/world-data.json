@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T22:30:23.558Z",
+  "generated": "2026-12-02T23:00:20.344Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -19,6 +19,10 @@
       {
         "userId": "usr_c5de53c5-61da-4d19-b942-a9dd14e3343e",
         "displayName": "_Silent"
+      },
+      {
+        "userId": "usr_5a6942aa-144c-4036-bed3-e0aee8cfbb09",
+        "displayName": "-Anks-"
       },
       {
         "userId": "usr_0a244393-8003-4f76-822c-da59dbcaabc0",
@@ -2315,6 +2319,10 @@
         "displayName": "_Silent"
       },
       {
+        "userId": "usr_5a6942aa-144c-4036-bed3-e0aee8cfbb09",
+        "displayName": "-Anks-"
+      },
+      {
         "userId": "usr_f70a6510-ae4a-40d5-80b3-54cf1e4b0737",
         "displayName": "-Tachyon-"
       },
@@ -2694,6 +2702,10 @@
       }
     ],
     "Dancer": [
+      {
+        "userId": "usr_5a6942aa-144c-4036-bed3-e0aee8cfbb09",
+        "displayName": "-Anks-"
+      },
       {
         "userId": "usr_0a244393-8003-4f76-822c-da59dbcaabc0",
         "displayName": "【data】"
@@ -4359,6 +4371,10 @@
       {
         "userId": "usr_c5de53c5-61da-4d19-b942-a9dd14e3343e",
         "displayName": "_Silent"
+      },
+      {
+        "userId": "usr_5a6942aa-144c-4036-bed3-e0aee8cfbb09",
+        "displayName": "-Anks-"
       },
       {
         "userId": "usr_f70a6510-ae4a-40d5-80b3-54cf1e4b0737",
