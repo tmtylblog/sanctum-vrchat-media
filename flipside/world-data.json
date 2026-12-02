@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T09:30:52.187Z",
+  "generated": "2026-12-02T18:46:30.296Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -3125,6 +3125,10 @@
         "displayName": "PammeMatth"
       },
       {
+        "userId": "usr_46aea692-8480-4a2a-8338-7ce81a2889e8",
+        "displayName": "PROUD RACCOON"
+      },
+      {
         "userId": "usr_04895f04-4b97-42ae-b0dd-10a252b95752",
         "displayName": "R2mus"
       },
@@ -3625,6 +3629,10 @@
         "displayName": "PammeMatth"
       },
       {
+        "userId": "usr_46aea692-8480-4a2a-8338-7ce81a2889e8",
+        "displayName": "PROUD RACCOON"
+      },
+      {
         "userId": "usr_04895f04-4b97-42ae-b0dd-10a252b95752",
         "displayName": "R2mus"
       },
@@ -4123,6 +4131,10 @@
         "displayName": "PammeMatth"
       },
       {
+        "userId": "usr_46aea692-8480-4a2a-8338-7ce81a2889e8",
+        "displayName": "PROUD RACCOON"
+      },
+      {
         "userId": "usr_04895f04-4b97-42ae-b0dd-10a252b95752",
         "displayName": "R2mus"
       },
@@ -4491,6 +4503,10 @@
       {
         "userId": "usr_a97e6118-0a6d-4a96-9d29-d6690d33b2a0",
         "displayName": "PammeMatth"
+      },
+      {
+        "userId": "usr_46aea692-8480-4a2a-8338-7ce81a2889e8",
+        "displayName": "PROUD RACCOON"
       },
       {
         "userId": "usr_589a479b-80cf-42c4-92e4-63cbd900a82b",
@@ -4913,6 +4929,10 @@
       {
         "userId": "usr_a97e6118-0a6d-4a96-9d29-d6690d33b2a0",
         "displayName": "PammeMatth"
+      },
+      {
+        "userId": "usr_46aea692-8480-4a2a-8338-7ce81a2889e8",
+        "displayName": "PROUD RACCOON"
       },
       {
         "userId": "usr_04895f04-4b97-42ae-b0dd-10a252b95752",
@@ -5413,6 +5433,10 @@
         "displayName": "PammeMatth"
       },
       {
+        "userId": "usr_46aea692-8480-4a2a-8338-7ce81a2889e8",
+        "displayName": "PROUD RACCOON"
+      },
+      {
         "userId": "usr_04895f04-4b97-42ae-b0dd-10a252b95752",
         "displayName": "R2mus"
       },
@@ -5783,6 +5807,10 @@
         "displayName": "PammeMatth"
       },
       {
+        "userId": "usr_46aea692-8480-4a2a-8338-7ce81a2889e8",
+        "displayName": "PROUD RACCOON"
+      },
+      {
         "userId": "usr_589a479b-80cf-42c4-92e4-63cbd900a82b",
         "displayName": "Rain_Iwa"
       },
@@ -6095,6 +6123,10 @@
       {
         "userId": "usr_a97e6118-0a6d-4a96-9d29-d6690d33b2a0",
         "displayName": "PammeMatth"
+      },
+      {
+        "userId": "usr_46aea692-8480-4a2a-8338-7ce81a2889e8",
+        "displayName": "PROUD RACCOON"
       },
       {
         "userId": "usr_589a479b-80cf-42c4-92e4-63cbd900a82b",
