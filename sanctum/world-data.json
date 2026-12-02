@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T09:30:31.286Z",
+  "generated": "2026-12-02T13:25:01.593Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -7199,6 +7199,16 @@
         "username": null,
         "puppetId": null
       }
-    ]
+    ],
+    "nowPlaying": {
+      "eventId": null,
+      "eventTitle": null,
+      "source": null,
+      "since": null,
+      "dj": [],
+      "vj": [],
+      "ld": [],
+      "dancers": []
+    }
   }
 }
