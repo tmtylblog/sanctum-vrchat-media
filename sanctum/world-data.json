@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T00:00:29.758Z",
+  "generated": "2026-12-03T16:00:30.379Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -1151,6 +1151,10 @@
       {
         "userId": "usr_2011129b-20ff-4a90-8741-37216451c977",
         "displayName": "ItsShmoogle"
+      },
+      {
+        "userId": "usr_668324d7-e8c1-4fb7-a714-8786ff075b7b",
+        "displayName": "ivo-spigel-05"
       },
       {
         "userId": "usr_8a1cdc50-69dd-4612-a090-8b7aa928772a",
@@ -3209,10 +3213,6 @@
         "displayName": "Rain_Iwa"
       },
       {
-        "userId": "usr_efc72bf2-0352-4502-b2a2-ad83d0d07609",
-        "displayName": "Red M"
-      },
-      {
         "userId": "usr_fb022c9b-3d0b-40b7-a5bb-b903551d541a",
         "displayName": "rei_reika"
       },
@@ -3709,10 +3709,6 @@
         "displayName": "Rain_Iwa"
       },
       {
-        "userId": "usr_efc72bf2-0352-4502-b2a2-ad83d0d07609",
-        "displayName": "Red M"
-      },
-      {
         "userId": "usr_fb022c9b-3d0b-40b7-a5bb-b903551d541a",
         "displayName": "rei_reika"
       },
@@ -4205,10 +4201,6 @@
       {
         "userId": "usr_589a479b-80cf-42c4-92e4-63cbd900a82b",
         "displayName": "Rain_Iwa"
-      },
-      {
-        "userId": "usr_efc72bf2-0352-4502-b2a2-ad83d0d07609",
-        "displayName": "Red M"
       },
       {
         "userId": "usr_fb022c9b-3d0b-40b7-a5bb-b903551d541a",
@@ -5007,10 +4999,6 @@
         "displayName": "Rain_Iwa"
       },
       {
-        "userId": "usr_efc72bf2-0352-4502-b2a2-ad83d0d07609",
-        "displayName": "Red M"
-      },
-      {
         "userId": "usr_fb022c9b-3d0b-40b7-a5bb-b903551d541a",
         "displayName": "rei_reika"
       },
@@ -5505,10 +5493,6 @@
         "displayName": "Rain_Iwa"
       },
       {
-        "userId": "usr_efc72bf2-0352-4502-b2a2-ad83d0d07609",
-        "displayName": "Red M"
-      },
-      {
         "userId": "usr_fb022c9b-3d0b-40b7-a5bb-b903551d541a",
         "displayName": "rei_reika"
       },
@@ -5871,10 +5855,6 @@
         "displayName": "Rain_Iwa"
       },
       {
-        "userId": "usr_efc72bf2-0352-4502-b2a2-ad83d0d07609",
-        "displayName": "Red M"
-      },
-      {
         "userId": "usr_fb022c9b-3d0b-40b7-a5bb-b903551d541a",
         "displayName": "rei_reika"
       },
@@ -6187,10 +6167,6 @@
       {
         "userId": "usr_589a479b-80cf-42c4-92e4-63cbd900a82b",
         "displayName": "Rain_Iwa"
-      },
-      {
-        "userId": "usr_efc72bf2-0352-4502-b2a2-ad83d0d07609",
-        "displayName": "Red M"
       },
       {
         "userId": "usr_fb022c9b-3d0b-40b7-a5bb-b903551d541a",
