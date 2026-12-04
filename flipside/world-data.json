@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T03:51:43.338Z",
+  "generated": "2026-12-04T20:00:46.788Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -1109,6 +1109,10 @@
         "displayName": "Ironstrom"
       },
       {
+        "userId": "usr_66587d90-f413-48c4-a5c2-99f93052b288",
+        "displayName": "Its․Dasllight"
+      },
+      {
         "userId": "usr_4811e034-1234-4f8b-b8af-9c193b8ea708",
         "displayName": "ItsCube"
       },
@@ -1441,6 +1445,10 @@
         "displayName": "Mawntee"
       },
       {
+        "userId": "usr_4367c265-d397-4b5a-93d5-f843252fd370",
+        "displayName": "MaxineTheSuka"
+      },
+      {
         "userId": "usr_94832cec-8617-43d4-8c0d-296c6e59d0f3",
         "displayName": "MayaHive"
       },
@@ -1647,6 +1655,10 @@
       {
         "userId": "usr_a24ec147-7e4d-41fa-bf1c-8fe700c2efa1",
         "displayName": "opti_vr"
+      },
+      {
+        "userId": "usr_5bb18964-12d4-4ce0-aa91-30c6b4b6e810",
+        "displayName": "Orange Punch"
       },
       {
         "userId": "usr_edd89223-2c4c-4092-9ff0-0bf4f2d56f08",
