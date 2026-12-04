@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T00:00:31.250Z",
+  "generated": "2026-12-04T03:51:28.593Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -3173,6 +3173,10 @@
         "displayName": "N10A"
       },
       {
+        "userId": "usr_93c3e0cf-14f6-478f-a021-3506482ff3c0",
+        "displayName": "NekoTiki"
+      },
+      {
         "userId": "usr_e9b2c819-8e13-4299-9cf4-4f6d7290c625",
         "displayName": "neriH"
       },
@@ -3275,6 +3279,10 @@
       {
         "userId": "usr_b747fd16-75f8-4118-bd48-7523770ffc15",
         "displayName": "Syn'"
+      },
+      {
+        "userId": "usr_42b6fc6e-e9bd-4766-88fc-66ec8178246d",
+        "displayName": "SyntheRux"
       },
       {
         "userId": "usr_4521538e-a32c-41ac-9f98-ad987c52c412",
@@ -3669,6 +3677,10 @@
         "displayName": "N10A"
       },
       {
+        "userId": "usr_93c3e0cf-14f6-478f-a021-3506482ff3c0",
+        "displayName": "NekoTiki"
+      },
+      {
         "userId": "usr_e9b2c819-8e13-4299-9cf4-4f6d7290c625",
         "displayName": "neriH"
       },
@@ -3771,6 +3783,10 @@
       {
         "userId": "usr_b747fd16-75f8-4118-bd48-7523770ffc15",
         "displayName": "Syn'"
+      },
+      {
+        "userId": "usr_42b6fc6e-e9bd-4766-88fc-66ec8178246d",
+        "displayName": "SyntheRux"
       },
       {
         "userId": "usr_4521538e-a32c-41ac-9f98-ad987c52c412",
@@ -4163,6 +4179,10 @@
         "displayName": "N10A"
       },
       {
+        "userId": "usr_93c3e0cf-14f6-478f-a021-3506482ff3c0",
+        "displayName": "NekoTiki"
+      },
+      {
         "userId": "usr_e9b2c819-8e13-4299-9cf4-4f6d7290c625",
         "displayName": "neriH"
       },
@@ -4265,6 +4285,10 @@
       {
         "userId": "usr_b747fd16-75f8-4118-bd48-7523770ffc15",
         "displayName": "Syn'"
+      },
+      {
+        "userId": "usr_42b6fc6e-e9bd-4766-88fc-66ec8178246d",
+        "displayName": "SyntheRux"
       },
       {
         "userId": "usr_4521538e-a32c-41ac-9f98-ad987c52c412",
@@ -4959,6 +4983,10 @@
         "displayName": "N10A"
       },
       {
+        "userId": "usr_93c3e0cf-14f6-478f-a021-3506482ff3c0",
+        "displayName": "NekoTiki"
+      },
+      {
         "userId": "usr_e9b2c819-8e13-4299-9cf4-4f6d7290c625",
         "displayName": "neriH"
       },
@@ -5061,6 +5089,10 @@
       {
         "userId": "usr_b747fd16-75f8-4118-bd48-7523770ffc15",
         "displayName": "Syn'"
+      },
+      {
+        "userId": "usr_42b6fc6e-e9bd-4766-88fc-66ec8178246d",
+        "displayName": "SyntheRux"
       },
       {
         "userId": "usr_4521538e-a32c-41ac-9f98-ad987c52c412",
@@ -5453,6 +5485,10 @@
         "displayName": "N10A"
       },
       {
+        "userId": "usr_93c3e0cf-14f6-478f-a021-3506482ff3c0",
+        "displayName": "NekoTiki"
+      },
+      {
         "userId": "usr_e9b2c819-8e13-4299-9cf4-4f6d7290c625",
         "displayName": "neriH"
       },
@@ -5555,6 +5591,10 @@
       {
         "userId": "usr_b747fd16-75f8-4118-bd48-7523770ffc15",
         "displayName": "Syn'"
+      },
+      {
+        "userId": "usr_42b6fc6e-e9bd-4766-88fc-66ec8178246d",
+        "displayName": "SyntheRux"
       },
       {
         "userId": "usr_4521538e-a32c-41ac-9f98-ad987c52c412",
