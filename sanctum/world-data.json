@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T16:00:30.379Z",
+  "generated": "2026-12-04T00:00:31.250Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -1277,6 +1277,10 @@
         "displayName": "kohadachan"
       },
       {
+        "userId": "usr_95146f4e-f20f-4822-aab4-c0d67a6cb43b",
+        "displayName": "ᴷᵒᵒʲ"
+      },
+      {
         "userId": "usr_5a390e4b-c137-443c-a587-64404cd5b10a",
         "displayName": "KriegChiffre"
       },
@@ -1429,6 +1433,10 @@
         "displayName": "Lе Petit Prince"
       },
       {
+        "userId": "usr_fd7a8713-1db0-459d-b917-17c92b599d47",
+        "displayName": "Mach_2"
+      },
+      {
         "userId": "usr_8fe413cf-e998-4ec7-b91b-66c799ffbd94",
         "displayName": "magictwin"
       },
@@ -1499,6 +1507,10 @@
       {
         "userId": "usr_128b2957-ead3-49d8-ad95-ca7cef035eab",
         "displayName": "Milteo"
+      },
+      {
+        "userId": "usr_b3099007-d1e5-425e-a73b-6cfad11cffa3",
+        "displayName": "Mina Jo"
       },
       {
         "userId": "usr_7d37ce11-1ad5-472f-b06e-fdada0cf7bf5",
