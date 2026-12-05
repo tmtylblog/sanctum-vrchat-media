@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T20:00:31.848Z",
+  "generated": "2026-12-05T15:30:30.898Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -465,6 +465,10 @@
         "displayName": "（ ALIEN ）"
       },
       {
+        "userId": "usr_0d0d678a-a31e-4521-bcd9-1304bf79c0f8",
+        "displayName": "༺ Lushbunny ༻"
+      },
+      {
         "userId": "usr_0a244393-8003-4f76-822c-da59dbcaabc0",
         "displayName": "【data】"
       },
@@ -511,6 +515,10 @@
       {
         "userId": "usr_f0c91f93-0373-4f55-a10c-dbfb3c50073b",
         "displayName": "~sniTChie~"
+      },
+      {
+        "userId": "usr_f7aa6ddc-b48b-4335-b8f7-8f3d2ace7a14",
+        "displayName": "~Tamoki~"
       },
       {
         "userId": "usr_02d3858e-ae05-4d7e-a565-7ffa11e3b18f",
