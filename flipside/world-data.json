@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:14:40.042Z",
+  "generated": "2026-12-11T19:15:08.546Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -109,10 +109,6 @@
         "displayName": "Misosa"
       },
       {
-        "userId": "usr_c1afe468-85a1-4e0d-9fc5-a3a7e3ab3c2b",
-        "displayName": "Mixieǃ"
-      },
-      {
         "userId": "usr_b8c1785e-fea6-4024-b536-c8ade20970aa",
         "displayName": "Nyan-Cyan"
       },
@@ -175,10 +171,6 @@
         "displayName": "Ariel Emerald"
       },
       {
-        "userId": "usr_fc1164d5-baab-489a-a59a-6ad52dafb3c8",
-        "displayName": "CablesOnline"
-      },
-      {
         "userId": "usr_06827b9e-5e46-494a-b26c-926c24dc4420",
         "displayName": "domebot1"
       },
@@ -209,10 +201,6 @@
       {
         "userId": "usr_ca1dbc7b-7b20-4f45-ba0c-28f70f0c583c",
         "displayName": "Luxifinity"
-      },
-      {
-        "userId": "usr_c1afe468-85a1-4e0d-9fc5-a3a7e3ab3c2b",
-        "displayName": "Mixieǃ"
       },
       {
         "userId": "usr_b8c1785e-fea6-4024-b536-c8ade20970aa",
@@ -253,10 +241,6 @@
       {
         "userId": "usr_5ec8b436-4c68-4421-a038-ce5788d43502",
         "displayName": "AcChosen"
-      },
-      {
-        "userId": "usr_fc1164d5-baab-489a-a59a-6ad52dafb3c8",
-        "displayName": "CablesOnline"
       },
       {
         "userId": "usr_06827b9e-5e46-494a-b26c-926c24dc4420",
@@ -2327,10 +2311,6 @@
         "displayName": "Bookieson"
       },
       {
-        "userId": "usr_fc1164d5-baab-489a-a59a-6ad52dafb3c8",
-        "displayName": "CablesOnline"
-      },
-      {
         "userId": "usr_6f516a79-b3b1-4345-bc88-71a5bab77877",
         "displayName": "DashVR"
       },
@@ -2387,10 +2367,6 @@
         "displayName": "Jᴜzo"
       },
       {
-        "userId": "usr_e99a6c11-a506-45d9-8bac-e98b21bf40b0",
-        "displayName": "Kaerun"
-      },
-      {
         "userId": "usr_36bd5a41-3e47-40c4-b937-78e892912d5e",
         "displayName": "Katyzon"
       },
@@ -2421,10 +2397,6 @@
       {
         "userId": "usr_ecb97ee3-2a8a-421b-9f06-2991e60af693",
         "displayName": "Misosa"
-      },
-      {
-        "userId": "usr_c1afe468-85a1-4e0d-9fc5-a3a7e3ab3c2b",
-        "displayName": "Mixieǃ"
       },
       {
         "userId": "usr_6ad1ebe3-5153-4bcf-be3d-f59caeaf48fe",
@@ -2541,10 +2513,6 @@
         "displayName": "Llamahat"
       },
       {
-        "userId": "usr_c1afe468-85a1-4e0d-9fc5-a3a7e3ab3c2b",
-        "displayName": "Mixieǃ"
-      },
-      {
         "userId": "usr_6ad1ebe3-5153-4bcf-be3d-f59caeaf48fe",
         "displayName": "Null_Omen"
       },
@@ -2649,10 +2617,6 @@
       {
         "userId": "usr_ecb97ee3-2a8a-421b-9f06-2991e60af693",
         "displayName": "Misosa"
-      },
-      {
-        "userId": "usr_c1afe468-85a1-4e0d-9fc5-a3a7e3ab3c2b",
-        "displayName": "Mixieǃ"
       },
       {
         "userId": "usr_70221641-74ac-41c3-b5b0-13e8f379f788",
