@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:16:36.796Z",
+  "generated": "2026-12-11T19:17:06.385Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -97,10 +97,6 @@
         "displayName": "O_nO"
       },
       {
-        "userId": "usr_fb022c9b-3d0b-40b7-a5bb-b903551d541a",
-        "displayName": "rei_reika"
-      },
-      {
         "userId": "usr_fdc56282-1712-4e2a-a15c-afe5b6e40e23",
         "displayName": "SillyStitches"
       },
@@ -167,20 +163,12 @@
         "displayName": "kohadachan"
       },
       {
-        "userId": "usr_72c3698b-964b-4748-82f4-5e113d0f7ef9",
-        "displayName": "kxa_dnb"
-      },
-      {
         "userId": "usr_ca1dbc7b-7b20-4f45-ba0c-28f70f0c583c",
         "displayName": "Luxifinity"
       },
       {
         "userId": "usr_b8c1785e-fea6-4024-b536-c8ade20970aa",
         "displayName": "Nyan-Cyan"
-      },
-      {
-        "userId": "usr_fb022c9b-3d0b-40b7-a5bb-b903551d541a",
-        "displayName": "rei_reika"
       },
       {
         "userId": "usr_8b2b2aab-1604-4a91-88c9-db39c42d7c41",
@@ -2255,10 +2243,6 @@
         "displayName": "beesha"
       },
       {
-        "userId": "usr_959c659f-7086-4b94-830f-7f136a0d85f1",
-        "displayName": "Bobby J"
-      },
-      {
         "userId": "usr_4a32a74c-70e2-4460-a2b2-b7381e6589ae",
         "displayName": "Bookieson"
       },
@@ -2319,10 +2303,6 @@
         "displayName": "Kryti_N"
       },
       {
-        "userId": "usr_72c3698b-964b-4748-82f4-5e113d0f7ef9",
-        "displayName": "kxa_dnb"
-      },
-      {
         "userId": "usr_5336f8d4-8716-448f-a773-35196036b110",
         "displayName": "Llamahat"
       },
@@ -2353,10 +2333,6 @@
       {
         "userId": "usr_a97e6118-0a6d-4a96-9d29-d6690d33b2a0",
         "displayName": "PammeMatth"
-      },
-      {
-        "userId": "usr_fb022c9b-3d0b-40b7-a5bb-b903551d541a",
-        "displayName": "rei_reika"
       },
       {
         "userId": "usr_8b2b2aab-1604-4a91-88c9-db39c42d7c41",
@@ -2529,10 +2505,6 @@
       {
         "userId": "usr_70221641-74ac-41c3-b5b0-13e8f379f788",
         "displayName": "O_nO"
-      },
-      {
-        "userId": "usr_fb022c9b-3d0b-40b7-a5bb-b903551d541a",
-        "displayName": "rei_reika"
       },
       {
         "userId": "usr_fdc56282-1712-4e2a-a15c-afe5b6e40e23",
