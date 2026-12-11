@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:20:40.889Z",
+  "generated": "2026-12-11T19:21:06.147Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -67,18 +67,6 @@
       {
         "userId": "usr_7023d326-083f-41fe-a3e9-27ea303b50c5",
         "displayName": "Slothcast"
-      },
-      {
-        "userId": "usr_aee101c1-9ec1-4446-91d0-8508f56ba5d3",
-        "displayName": "おきらくモウモウ"
-      },
-      {
-        "userId": "usr_ea92af73-8b90-4383-a21c-8891b70f4601",
-        "displayName": "ツクヨミ`"
-      },
-      {
-        "userId": "usr_e5442f04-94db-4332-9fa9-c8309cbf85fb",
-        "displayName": "ハニーBEE"
       }
     ],
     "Host": [
@@ -97,10 +85,6 @@
       {
         "userId": "usr_f48a23e4-098f-4e18-b06f-110ddd2bb54b",
         "displayName": "domebot2-aggregator b54b"
-      },
-      {
-        "userId": "usr_ca1dbc7b-7b20-4f45-ba0c-28f70f0c583c",
-        "displayName": "Luxifinity"
       },
       {
         "userId": "usr_b8c1785e-fea6-4024-b536-c8ade20970aa",
@@ -127,10 +111,6 @@
       {
         "userId": "usr_de2a1378-8583-46ac-9c20-559f6e72639d",
         "displayName": "domebot2"
-      },
-      {
-        "userId": "usr_ca1dbc7b-7b20-4f45-ba0c-28f70f0c583c",
-        "displayName": "Luxifinity"
       },
       {
         "userId": "usr_6ad1ebe3-5153-4bcf-be3d-f59caeaf48fe",
@@ -2183,10 +2163,6 @@
         "displayName": "Kryti_N"
       },
       {
-        "userId": "usr_ca1dbc7b-7b20-4f45-ba0c-28f70f0c583c",
-        "displayName": "Luxifinity"
-      },
-      {
         "userId": "usr_ecb97ee3-2a8a-421b-9f06-2991e60af693",
         "displayName": "Misosa"
       },
@@ -2217,18 +2193,6 @@
       {
         "userId": "usr_3c4a1003-2237-4e1d-be0e-bb71ef6480b0",
         "displayName": "susperia"
-      },
-      {
-        "userId": "usr_aee101c1-9ec1-4446-91d0-8508f56ba5d3",
-        "displayName": "おきらくモウモウ"
-      },
-      {
-        "userId": "usr_ea92af73-8b90-4383-a21c-8891b70f4601",
-        "displayName": "ツクヨミ`"
-      },
-      {
-        "userId": "usr_e5442f04-94db-4332-9fa9-c8309cbf85fb",
-        "displayName": "ハニーBEE"
       }
     ],
     "World Operator": [
@@ -2309,14 +2273,6 @@
       {
         "userId": "usr_fdc56282-1712-4e2a-a15c-afe5b6e40e23",
         "displayName": "SillyStitches"
-      },
-      {
-        "userId": "usr_aee101c1-9ec1-4446-91d0-8508f56ba5d3",
-        "displayName": "おきらくモウモウ"
-      },
-      {
-        "userId": "usr_ea92af73-8b90-4383-a21c-8891b70f4601",
-        "displayName": "ツクヨミ`"
       }
     ],
     "Supporter": [
