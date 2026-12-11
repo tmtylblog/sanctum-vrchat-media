@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:11:59.833Z",
+  "generated": "2026-12-11T19:12:51.578Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -55,10 +55,6 @@
       {
         "userId": "usr_617040d8-3560-497a-a38f-bdb274ba4ee5",
         "displayName": "AyumiKoi"
-      },
-      {
-        "userId": "usr_a367d6c3-ad94-4a88-83b2-822aaa071fac",
-        "displayName": "AyyyyRik"
       },
       {
         "userId": "usr_a02a7604-ca82-4802-a465-a5f553a72556",
@@ -171,10 +167,6 @@
       {
         "userId": "usr_edebffaa-9192-450a-a2c9-df85c0afbfe7",
         "displayName": "Xee Xee"
-      },
-      {
-        "userId": "usr_1516ca40-edd5-4a55-aafd-0a9fef9e329d",
-        "displayName": "Xyare"
       },
       {
         "userId": "usr_aee101c1-9ec1-4446-91d0-8508f56ba5d3",
@@ -2367,10 +2359,6 @@
         "displayName": "AyumiKoi"
       },
       {
-        "userId": "usr_a367d6c3-ad94-4a88-83b2-822aaa071fac",
-        "displayName": "AyyyyRik"
-      },
-      {
         "userId": "usr_a02a7604-ca82-4802-a465-a5f553a72556",
         "displayName": "beesha"
       },
@@ -2563,10 +2551,6 @@
         "displayName": "Xee Xee"
       },
       {
-        "userId": "usr_1516ca40-edd5-4a55-aafd-0a9fef9e329d",
-        "displayName": "Xyare"
-      },
-      {
         "userId": "usr_aee101c1-9ec1-4446-91d0-8508f56ba5d3",
         "displayName": "おきらくモウモウ"
       },
@@ -2599,10 +2583,6 @@
       {
         "userId": "usr_b56325f6-f494-4351-939f-7478db325657",
         "displayName": "Ariel Emerald"
-      },
-      {
-        "userId": "usr_a367d6c3-ad94-4a88-83b2-822aaa071fac",
-        "displayName": "AyyyyRik"
       },
       {
         "userId": "usr_06827b9e-5e46-494a-b26c-926c24dc4420",
@@ -2797,10 +2777,6 @@
       {
         "userId": "usr_edebffaa-9192-450a-a2c9-df85c0afbfe7",
         "displayName": "Xee Xee"
-      },
-      {
-        "userId": "usr_1516ca40-edd5-4a55-aafd-0a9fef9e329d",
-        "displayName": "Xyare"
       },
       {
         "userId": "usr_aee101c1-9ec1-4446-91d0-8508f56ba5d3",
