@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:18:00.308Z",
+  "generated": "2026-12-11T19:18:25.570Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -127,10 +127,6 @@
         "displayName": "AcChosen"
       },
       {
-        "userId": "usr_b56325f6-f494-4351-939f-7478db325657",
-        "displayName": "Ariel Emerald"
-      },
-      {
         "userId": "usr_06827b9e-5e46-494a-b26c-926c24dc4420",
         "displayName": "domebot1"
       },
@@ -161,20 +157,6 @@
       {
         "userId": "usr_7023d326-083f-41fe-a3e9-27ea303b50c5",
         "displayName": "Slothcast"
-      }
-    ],
-    "Admin": [
-      {
-        "userId": "usr_6ad1ebe3-5153-4bcf-be3d-f59caeaf48fe",
-        "displayName": "Null_Omen"
-      },
-      {
-        "userId": "usr_7023d326-083f-41fe-a3e9-27ea303b50c5",
-        "displayName": "Slothcast"
-      },
-      {
-        "userId": "usr_10624ac0-ae1b-4b79-9f4c-7bed09de2d94",
-        "displayName": "SwaMusic"
       }
     ],
     "Moderator": [
@@ -211,10 +193,6 @@
         "displayName": "Slothcast"
       },
       {
-        "userId": "usr_10624ac0-ae1b-4b79-9f4c-7bed09de2d94",
-        "displayName": "SwaMusic"
-      },
-      {
         "userId": "usr_06aebe4f-e50c-46ef-a5d9-9dc6eb62d6d9",
         "displayName": "Vesturo"
       }
@@ -227,6 +205,16 @@
       {
         "userId": "usr_b8c1785e-fea6-4024-b536-c8ade20970aa",
         "displayName": "Nyan-Cyan"
+      },
+      {
+        "userId": "usr_7023d326-083f-41fe-a3e9-27ea303b50c5",
+        "displayName": "Slothcast"
+      }
+    ],
+    "Admin": [
+      {
+        "userId": "usr_6ad1ebe3-5153-4bcf-be3d-f59caeaf48fe",
+        "displayName": "Null_Omen"
       },
       {
         "userId": "usr_7023d326-083f-41fe-a3e9-27ea303b50c5",
@@ -2207,10 +2195,6 @@
         "displayName": "AizenDove"
       },
       {
-        "userId": "usr_b56325f6-f494-4351-939f-7478db325657",
-        "displayName": "Ariel Emerald"
-      },
-      {
         "userId": "usr_617040d8-3560-497a-a38f-bdb274ba4ee5",
         "displayName": "AyumiKoi"
       },
@@ -2319,10 +2303,6 @@
         "displayName": "susperia"
       },
       {
-        "userId": "usr_10624ac0-ae1b-4b79-9f4c-7bed09de2d94",
-        "displayName": "SwaMusic"
-      },
-      {
         "userId": "usr_4521538e-a32c-41ac-9f98-ad987c52c412",
         "displayName": "tama_renko"
       },
@@ -2351,10 +2331,6 @@
       {
         "userId": "usr_5ec8b436-4c68-4421-a038-ce5788d43502",
         "displayName": "AcChosen"
-      },
-      {
-        "userId": "usr_b56325f6-f494-4351-939f-7478db325657",
-        "displayName": "Ariel Emerald"
       },
       {
         "userId": "usr_06827b9e-5e46-494a-b26c-926c24dc4420",
@@ -2391,10 +2367,6 @@
       {
         "userId": "usr_7023d326-083f-41fe-a3e9-27ea303b50c5",
         "displayName": "Slothcast"
-      },
-      {
-        "userId": "usr_10624ac0-ae1b-4b79-9f4c-7bed09de2d94",
-        "displayName": "SwaMusic"
       },
       {
         "userId": "usr_06aebe4f-e50c-46ef-a5d9-9dc6eb62d6d9",
