@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:17:32.705Z",
+  "generated": "2026-12-11T19:18:00.308Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -19,10 +19,6 @@
       {
         "userId": "usr_5a6942aa-144c-4036-bed3-e0aee8cfbb09",
         "displayName": "-Anks-"
-      },
-      {
-        "userId": "usr_2805613d-ff9c-4120-82c6-7d5f4364ae07",
-        "displayName": "〔レン〕"
       },
       {
         "userId": "usr_02d3858e-ae05-4d7e-a565-7ffa11e3b18f",
@@ -126,10 +122,6 @@
       }
     ],
     "Host": [
-      {
-        "userId": "usr_2805613d-ff9c-4120-82c6-7d5f4364ae07",
-        "displayName": "〔レン〕"
-      },
       {
         "userId": "usr_5ec8b436-4c68-4421-a038-ce5788d43502",
         "displayName": "AcChosen"
@@ -2203,10 +2195,6 @@
         "displayName": "-Tachyon-"
       },
       {
-        "userId": "usr_2805613d-ff9c-4120-82c6-7d5f4364ae07",
-        "displayName": "〔レン〕"
-      },
-      {
         "userId": "usr_02d3858e-ae05-4d7e-a565-7ffa11e3b18f",
         "displayName": "~Xia~"
       },
@@ -2417,10 +2405,6 @@
       {
         "userId": "usr_5a6942aa-144c-4036-bed3-e0aee8cfbb09",
         "displayName": "-Anks-"
-      },
-      {
-        "userId": "usr_2805613d-ff9c-4120-82c6-7d5f4364ae07",
-        "displayName": "〔レン〕"
       },
       {
         "userId": "usr_02d3858e-ae05-4d7e-a565-7ffa11e3b18f",
