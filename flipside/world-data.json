@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:16:06.852Z",
+  "generated": "2026-12-11T19:16:36.796Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -21,10 +21,6 @@
         "displayName": "-Anks-"
       },
       {
-        "userId": "usr_0a244393-8003-4f76-822c-da59dbcaabc0",
-        "displayName": "【data】"
-      },
-      {
         "userId": "usr_2805613d-ff9c-4120-82c6-7d5f4364ae07",
         "displayName": "〔レン〕"
       },
@@ -35,10 +31,6 @@
       {
         "userId": "usr_5ec8b436-4c68-4421-a038-ce5788d43502",
         "displayName": "AcChosen"
-      },
-      {
-        "userId": "usr_4577038c-8ae4-4f2d-8745-73a480ee345d",
-        "displayName": "Adri123478"
       },
       {
         "userId": "usr_172bd6d5-bbb9-4fb6-8fa5-dde88985fa06",
@@ -125,10 +117,6 @@
         "displayName": "Vesturo"
       },
       {
-        "userId": "usr_edebffaa-9192-450a-a2c9-df85c0afbfe7",
-        "displayName": "Xee Xee"
-      },
-      {
         "userId": "usr_aee101c1-9ec1-4446-91d0-8508f56ba5d3",
         "displayName": "おきらくモウモウ"
       },
@@ -201,10 +189,6 @@
       {
         "userId": "usr_7023d326-083f-41fe-a3e9-27ea303b50c5",
         "displayName": "Slothcast"
-      },
-      {
-        "userId": "usr_ffc409e3-0aad-41e1-8159-8a813f71e79e",
-        "displayName": "witherdWhisper"
       }
     ],
     "Admin": [
@@ -265,10 +249,6 @@
       {
         "userId": "usr_06aebe4f-e50c-46ef-a5d9-9dc6eb62d6d9",
         "displayName": "Vesturo"
-      },
-      {
-        "userId": "usr_ffc409e3-0aad-41e1-8159-8a813f71e79e",
-        "displayName": "witherdWhisper"
       }
     ],
     "Group Owner": [
@@ -2247,10 +2227,6 @@
         "displayName": "-Tachyon-"
       },
       {
-        "userId": "usr_0a244393-8003-4f76-822c-da59dbcaabc0",
-        "displayName": "【data】"
-      },
-      {
         "userId": "usr_2805613d-ff9c-4120-82c6-7d5f4364ae07",
         "displayName": "〔レン〕"
       },
@@ -2261,10 +2237,6 @@
       {
         "userId": "usr_5ec8b436-4c68-4421-a038-ce5788d43502",
         "displayName": "AcChosen"
-      },
-      {
-        "userId": "usr_4577038c-8ae4-4f2d-8745-73a480ee345d",
-        "displayName": "Adri123478"
       },
       {
         "userId": "usr_172bd6d5-bbb9-4fb6-8fa5-dde88985fa06",
@@ -2415,10 +2387,6 @@
         "displayName": "Vesturo"
       },
       {
-        "userId": "usr_edebffaa-9192-450a-a2c9-df85c0afbfe7",
-        "displayName": "Xee Xee"
-      },
-      {
         "userId": "usr_aee101c1-9ec1-4446-91d0-8508f56ba5d3",
         "displayName": "おきらくモウモウ"
       },
@@ -2439,10 +2407,6 @@
       {
         "userId": "usr_5ec8b436-4c68-4421-a038-ce5788d43502",
         "displayName": "AcChosen"
-      },
-      {
-        "userId": "usr_4577038c-8ae4-4f2d-8745-73a480ee345d",
-        "displayName": "Adri123478"
       },
       {
         "userId": "usr_b56325f6-f494-4351-939f-7478db325657",
@@ -2501,10 +2465,6 @@
       {
         "userId": "usr_5a6942aa-144c-4036-bed3-e0aee8cfbb09",
         "displayName": "-Anks-"
-      },
-      {
-        "userId": "usr_0a244393-8003-4f76-822c-da59dbcaabc0",
-        "displayName": "【data】"
       },
       {
         "userId": "usr_2805613d-ff9c-4120-82c6-7d5f4364ae07",
@@ -2585,10 +2545,6 @@
       {
         "userId": "usr_06aebe4f-e50c-46ef-a5d9-9dc6eb62d6d9",
         "displayName": "Vesturo"
-      },
-      {
-        "userId": "usr_edebffaa-9192-450a-a2c9-df85c0afbfe7",
-        "displayName": "Xee Xee"
       },
       {
         "userId": "usr_aee101c1-9ec1-4446-91d0-8508f56ba5d3",
