@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:21:33.142Z",
+  "generated": "2026-12-11T19:22:01.691Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -25,32 +25,12 @@
         "displayName": "AcChosen"
       },
       {
-        "userId": "usr_4a32a74c-70e2-4460-a2b2-b7381e6589ae",
-        "displayName": "Bookieson"
-      },
-      {
         "userId": "usr_70cb0794-431f-4a3b-aca2-6ba94221f9cf",
         "displayName": "furedy"
       },
       {
-        "userId": "usr_f69982c2-919b-4420-bd3a-2c57eb970f67",
-        "displayName": "Ironstrom"
-      },
-      {
-        "userId": "usr_36bd5a41-3e47-40c4-b937-78e892912d5e",
-        "displayName": "Katyzon"
-      },
-      {
-        "userId": "usr_ecb97ee3-2a8a-421b-9f06-2991e60af693",
-        "displayName": "Misosa"
-      },
-      {
         "userId": "usr_b8c1785e-fea6-4024-b536-c8ade20970aa",
         "displayName": "Nyan-Cyan"
-      },
-      {
-        "userId": "usr_fdc56282-1712-4e2a-a15c-afe5b6e40e23",
-        "displayName": "SillyStitches"
       },
       {
         "userId": "usr_7023d326-083f-41fe-a3e9-27ea303b50c5",
@@ -2103,10 +2083,6 @@
         "displayName": "AcChosen"
       },
       {
-        "userId": "usr_4a32a74c-70e2-4460-a2b2-b7381e6589ae",
-        "displayName": "Bookieson"
-      },
-      {
         "userId": "usr_06827b9e-5e46-494a-b26c-926c24dc4420",
         "displayName": "domebot1"
       },
@@ -2123,16 +2099,8 @@
         "displayName": "furedy"
       },
       {
-        "userId": "usr_f69982c2-919b-4420-bd3a-2c57eb970f67",
-        "displayName": "Ironstrom"
-      },
-      {
         "userId": "usr_0021bf6c-901e-4db7-87ba-031cb31e165e",
         "displayName": "ju․no"
-      },
-      {
-        "userId": "usr_ecb97ee3-2a8a-421b-9f06-2991e60af693",
-        "displayName": "Misosa"
       },
       {
         "userId": "usr_6ad1ebe3-5153-4bcf-be3d-f59caeaf48fe",
@@ -2149,10 +2117,6 @@
       {
         "userId": "usr_8b2b2aab-1604-4a91-88c9-db39c42d7c41",
         "displayName": "SANCTUM_STUDIO"
-      },
-      {
-        "userId": "usr_fdc56282-1712-4e2a-a15c-afe5b6e40e23",
-        "displayName": "SillyStitches"
       },
       {
         "userId": "usr_7023d326-083f-41fe-a3e9-27ea303b50c5",
@@ -2211,24 +2175,8 @@
         "displayName": "AcChosen"
       },
       {
-        "userId": "usr_4a32a74c-70e2-4460-a2b2-b7381e6589ae",
-        "displayName": "Bookieson"
-      },
-      {
         "userId": "usr_70cb0794-431f-4a3b-aca2-6ba94221f9cf",
         "displayName": "furedy"
-      },
-      {
-        "userId": "usr_f69982c2-919b-4420-bd3a-2c57eb970f67",
-        "displayName": "Ironstrom"
-      },
-      {
-        "userId": "usr_ecb97ee3-2a8a-421b-9f06-2991e60af693",
-        "displayName": "Misosa"
-      },
-      {
-        "userId": "usr_fdc56282-1712-4e2a-a15c-afe5b6e40e23",
-        "displayName": "SillyStitches"
       }
     ],
     "Supporter": [
