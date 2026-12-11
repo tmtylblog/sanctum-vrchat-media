@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T19:17:34.608Z",
-  "revision": 1797016654,
+  "generatedAt": "2026-12-11T19:18:02.350Z",
+  "revision": 1797016682,
   "hash": {
     "saltVersion": "default"
   },
@@ -20,7 +20,6 @@
     "Host": [
       "035e00134eacb1c0",
       "058a07981462faa2",
-      "0ec174998e303cd4",
       "32c9f3b5d2b4fe16",
       "54d93bc12a80de40",
       "735a8d46c9aed90c",
@@ -46,7 +45,6 @@
       "0232e52ef0b6269c",
       "035e00134eacb1c0",
       "058a07981462faa2",
-      "0ec174998e303cd4",
       "1138593c2b58c48e",
       "12a1d16051f2a8e7",
       "19b294285a29b88c",
@@ -87,7 +85,6 @@
     ],
     "Dancer": [
       "0232e52ef0b6269c",
-      "0ec174998e303cd4",
       "1138593c2b58c48e",
       "12a1d16051f2a8e7",
       "19b294285a29b88c",
@@ -763,8 +760,7 @@
       "89b711d43ed73ee6",
       "cc1f82cbcd2fc0d5",
       "f84663436399102d",
-      "fb7192c8cae02a19",
-      "fdacc7b85bb999f4"
+      "fb7192c8cae02a19"
     ],
     "Moderator": [
       "1b15e3b82b9d7272",
@@ -818,8 +814,7 @@
       "d999e33b6348bd23",
       "f0e3fc0c054ff36f",
       "f84663436399102d",
-      "fb7192c8cae02a19",
-      "fdacc7b85bb999f4"
+      "fb7192c8cae02a19"
     ],
     "Dancer": [
       "2152f9fb6fe55731",
@@ -844,8 +839,7 @@
       "a9b0b931c1643062",
       "bb9cdc4c2661b2bd",
       "d999e33b6348bd23",
-      "f0e3fc0c054ff36f",
-      "fdacc7b85bb999f4"
+      "f0e3fc0c054ff36f"
     ],
     "Traveler": [
       "0074986afa2fd9e2",
@@ -1484,7 +1478,6 @@
     ],
     "Performer": [
       "-Anks-",
-      "〔レン〕",
       "~Xia~",
       "AcChosen",
       "AizenDove",
