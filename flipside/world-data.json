@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:21:06.147Z",
+  "generated": "2026-12-11T19:21:33.142Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -25,16 +25,8 @@
         "displayName": "AcChosen"
       },
       {
-        "userId": "usr_a02a7604-ca82-4802-a465-a5f553a72556",
-        "displayName": "beesha"
-      },
-      {
         "userId": "usr_4a32a74c-70e2-4460-a2b2-b7381e6589ae",
         "displayName": "Bookieson"
-      },
-      {
-        "userId": "usr_0941040e-0c07-4a37-8775-4b41add45fee",
-        "displayName": "flowersoul-"
       },
       {
         "userId": "usr_70cb0794-431f-4a3b-aca2-6ba94221f9cf",
@@ -43,10 +35,6 @@
       {
         "userId": "usr_f69982c2-919b-4420-bd3a-2c57eb970f67",
         "displayName": "Ironstrom"
-      },
-      {
-        "userId": "usr_42b3b6f0-620c-465b-aca0-ba2d7d492988",
-        "displayName": "ItsRiko"
       },
       {
         "userId": "usr_36bd5a41-3e47-40c4-b937-78e892912d5e",
@@ -2115,10 +2103,6 @@
         "displayName": "AcChosen"
       },
       {
-        "userId": "usr_a02a7604-ca82-4802-a465-a5f553a72556",
-        "displayName": "beesha"
-      },
-      {
         "userId": "usr_4a32a74c-70e2-4460-a2b2-b7381e6589ae",
         "displayName": "Bookieson"
       },
@@ -2135,10 +2119,6 @@
         "displayName": "domebot2-aggregator b54b"
       },
       {
-        "userId": "usr_0941040e-0c07-4a37-8775-4b41add45fee",
-        "displayName": "flowersoul-"
-      },
-      {
         "userId": "usr_70cb0794-431f-4a3b-aca2-6ba94221f9cf",
         "displayName": "furedy"
       },
@@ -2147,20 +2127,8 @@
         "displayName": "Ironstrom"
       },
       {
-        "userId": "usr_42b3b6f0-620c-465b-aca0-ba2d7d492988",
-        "displayName": "ItsRiko"
-      },
-      {
         "userId": "usr_0021bf6c-901e-4db7-87ba-031cb31e165e",
         "displayName": "ju․no"
-      },
-      {
-        "userId": "usr_36bd5a41-3e47-40c4-b937-78e892912d5e",
-        "displayName": "Katyzon"
-      },
-      {
-        "userId": "usr_bcc5a7c8-8537-49bc-8452-38ba3f3d77f9",
-        "displayName": "Kryti_N"
       },
       {
         "userId": "usr_ecb97ee3-2a8a-421b-9f06-2991e60af693",
@@ -2247,24 +2215,12 @@
         "displayName": "Bookieson"
       },
       {
-        "userId": "usr_0941040e-0c07-4a37-8775-4b41add45fee",
-        "displayName": "flowersoul-"
-      },
-      {
         "userId": "usr_70cb0794-431f-4a3b-aca2-6ba94221f9cf",
         "displayName": "furedy"
       },
       {
         "userId": "usr_f69982c2-919b-4420-bd3a-2c57eb970f67",
         "displayName": "Ironstrom"
-      },
-      {
-        "userId": "usr_42b3b6f0-620c-465b-aca0-ba2d7d492988",
-        "displayName": "ItsRiko"
-      },
-      {
-        "userId": "usr_36bd5a41-3e47-40c4-b937-78e892912d5e",
-        "displayName": "Katyzon"
       },
       {
         "userId": "usr_ecb97ee3-2a8a-421b-9f06-2991e60af693",
