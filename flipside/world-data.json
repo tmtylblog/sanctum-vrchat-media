@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:19:16.189Z",
+  "generated": "2026-12-11T19:19:44.735Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -89,10 +89,6 @@
         "displayName": "Slothcast"
       },
       {
-        "userId": "usr_06aebe4f-e50c-46ef-a5d9-9dc6eb62d6d9",
-        "displayName": "Vesturo"
-      },
-      {
         "userId": "usr_aee101c1-9ec1-4446-91d0-8508f56ba5d3",
         "displayName": "おきらくモウモウ"
       },
@@ -171,10 +167,6 @@
       {
         "userId": "usr_7023d326-083f-41fe-a3e9-27ea303b50c5",
         "displayName": "Slothcast"
-      },
-      {
-        "userId": "usr_06aebe4f-e50c-46ef-a5d9-9dc6eb62d6d9",
-        "displayName": "Vesturo"
       }
     ],
     "Group Owner": [
@@ -2271,10 +2263,6 @@
         "displayName": "susperia"
       },
       {
-        "userId": "usr_06aebe4f-e50c-46ef-a5d9-9dc6eb62d6d9",
-        "displayName": "Vesturo"
-      },
-      {
         "userId": "usr_aee101c1-9ec1-4446-91d0-8508f56ba5d3",
         "displayName": "おきらくモウモウ"
       },
@@ -2327,10 +2315,6 @@
       {
         "userId": "usr_7023d326-083f-41fe-a3e9-27ea303b50c5",
         "displayName": "Slothcast"
-      },
-      {
-        "userId": "usr_06aebe4f-e50c-46ef-a5d9-9dc6eb62d6d9",
-        "displayName": "Vesturo"
       }
     ],
     "Dancer": [
@@ -2393,10 +2377,6 @@
       {
         "userId": "usr_fdc56282-1712-4e2a-a15c-afe5b6e40e23",
         "displayName": "SillyStitches"
-      },
-      {
-        "userId": "usr_06aebe4f-e50c-46ef-a5d9-9dc6eb62d6d9",
-        "displayName": "Vesturo"
       },
       {
         "userId": "usr_aee101c1-9ec1-4446-91d0-8508f56ba5d3",
