@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:12:51.578Z",
+  "generated": "2026-12-11T19:13:17.966Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -127,10 +127,6 @@
       {
         "userId": "usr_c1afe468-85a1-4e0d-9fc5-a3a7e3ab3c2b",
         "displayName": "Mixieǃ"
-      },
-      {
-        "userId": "usr_e9b2c819-8e13-4299-9cf4-4f6d7290c625",
-        "displayName": "neriH"
       },
       {
         "userId": "usr_b8c1785e-fea6-4024-b536-c8ade20970aa",
@@ -2487,10 +2483,6 @@
         "displayName": "MUZZ_"
       },
       {
-        "userId": "usr_e9b2c819-8e13-4299-9cf4-4f6d7290c625",
-        "displayName": "neriH"
-      },
-      {
         "userId": "usr_6ad1ebe3-5153-4bcf-be3d-f59caeaf48fe",
         "displayName": "Null_Omen"
       },
@@ -2521,10 +2513,6 @@
       {
         "userId": "usr_7023d326-083f-41fe-a3e9-27ea303b50c5",
         "displayName": "Slothcast"
-      },
-      {
-        "userId": "usr_e9217838-7cd9-4475-9e55-36cf58896cca",
-        "displayName": "SoftlySteph"
       },
       {
         "userId": "usr_3c4a1003-2237-4e1d-be0e-bb71ef6480b0",
@@ -2641,10 +2629,6 @@
         "displayName": "Slothcast"
       },
       {
-        "userId": "usr_e9217838-7cd9-4475-9e55-36cf58896cca",
-        "displayName": "SoftlySteph"
-      },
-      {
         "userId": "usr_10624ac0-ae1b-4b79-9f4c-7bed09de2d94",
         "displayName": "SwaMusic"
       },
@@ -2747,10 +2731,6 @@
         "displayName": "Mixieǃ"
       },
       {
-        "userId": "usr_e9b2c819-8e13-4299-9cf4-4f6d7290c625",
-        "displayName": "neriH"
-      },
-      {
         "userId": "usr_70221641-74ac-41c3-b5b0-13e8f379f788",
         "displayName": "O_nO"
       },
@@ -2761,10 +2741,6 @@
       {
         "userId": "usr_fdc56282-1712-4e2a-a15c-afe5b6e40e23",
         "displayName": "SillyStitches"
-      },
-      {
-        "userId": "usr_e9217838-7cd9-4475-9e55-36cf58896cca",
-        "displayName": "SoftlySteph"
       },
       {
         "userId": "usr_4521538e-a32c-41ac-9f98-ad987c52c412",
