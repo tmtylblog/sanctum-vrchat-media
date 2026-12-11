@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:18:51.277Z",
+  "generated": "2026-12-11T19:19:16.189Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -69,10 +69,6 @@
         "displayName": "Katyzon"
       },
       {
-        "userId": "usr_20440d0b-9a96-4eaf-8b05-58d48a803b21",
-        "displayName": "Maru-17"
-      },
-      {
         "userId": "usr_ecb97ee3-2a8a-421b-9f06-2991e60af693",
         "displayName": "Misosa"
       },
@@ -91,10 +87,6 @@
       {
         "userId": "usr_7023d326-083f-41fe-a3e9-27ea303b50c5",
         "displayName": "Slothcast"
-      },
-      {
-        "userId": "usr_4521538e-a32c-41ac-9f98-ad987c52c412",
-        "displayName": "tama_renko"
       },
       {
         "userId": "usr_06aebe4f-e50c-46ef-a5d9-9dc6eb62d6d9",
@@ -2243,10 +2235,6 @@
         "displayName": "Luxifinity"
       },
       {
-        "userId": "usr_20440d0b-9a96-4eaf-8b05-58d48a803b21",
-        "displayName": "Maru-17"
-      },
-      {
         "userId": "usr_ecb97ee3-2a8a-421b-9f06-2991e60af693",
         "displayName": "Misosa"
       },
@@ -2281,10 +2269,6 @@
       {
         "userId": "usr_3c4a1003-2237-4e1d-be0e-bb71ef6480b0",
         "displayName": "susperia"
-      },
-      {
-        "userId": "usr_4521538e-a32c-41ac-9f98-ad987c52c412",
-        "displayName": "tama_renko"
       },
       {
         "userId": "usr_06aebe4f-e50c-46ef-a5d9-9dc6eb62d6d9",
@@ -2399,10 +2383,6 @@
         "displayName": "Katyzon"
       },
       {
-        "userId": "usr_20440d0b-9a96-4eaf-8b05-58d48a803b21",
-        "displayName": "Maru-17"
-      },
-      {
         "userId": "usr_ecb97ee3-2a8a-421b-9f06-2991e60af693",
         "displayName": "Misosa"
       },
@@ -2413,10 +2393,6 @@
       {
         "userId": "usr_fdc56282-1712-4e2a-a15c-afe5b6e40e23",
         "displayName": "SillyStitches"
-      },
-      {
-        "userId": "usr_4521538e-a32c-41ac-9f98-ad987c52c412",
-        "displayName": "tama_renko"
       },
       {
         "userId": "usr_06aebe4f-e50c-46ef-a5d9-9dc6eb62d6d9",
