@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T19:22:28.521Z",
-  "revision": 1797016948,
+  "generatedAt": "2026-12-11T23:37:31.848Z",
+  "revision": 1797032251,
   "hash": {
     "saltVersion": "default"
   },
@@ -3361,7 +3361,8 @@
     "toggles": {
       "lunetteMain": false,
       "lunetteSide1": false,
-      "lunetteSide2": false,
+      "lunetteLargeScreen": true,
+      "lunetteMoonLight": false,
       "aux1": false,
       "aux2": false,
       "aux3": false,
