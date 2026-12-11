@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:17:06.385Z",
+  "generated": "2026-12-11T19:17:32.705Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -75,10 +75,6 @@
       {
         "userId": "usr_36bd5a41-3e47-40c4-b937-78e892912d5e",
         "displayName": "Katyzon"
-      },
-      {
-        "userId": "usr_5336f8d4-8716-448f-a773-35196036b110",
-        "displayName": "Llamahat"
       },
       {
         "userId": "usr_20440d0b-9a96-4eaf-8b05-58d48a803b21",
@@ -159,10 +155,6 @@
         "displayName": "JustARandom_"
       },
       {
-        "userId": "usr_7fb63252-1681-4a5f-9fe6-31b75193fa27",
-        "displayName": "kohadachan"
-      },
-      {
         "userId": "usr_ca1dbc7b-7b20-4f45-ba0c-28f70f0c583c",
         "displayName": "Luxifinity"
       },
@@ -209,10 +201,6 @@
       {
         "userId": "usr_c0f7de09-60c5-4eb0-b6bc-e18a1b873bc4",
         "displayName": "JustARandom_"
-      },
-      {
-        "userId": "usr_7fb63252-1681-4a5f-9fe6-31b75193fa27",
-        "displayName": "kohadachan"
       },
       {
         "userId": "usr_ca1dbc7b-7b20-4f45-ba0c-28f70f0c583c",
@@ -2295,16 +2283,8 @@
         "displayName": "Katyzon"
       },
       {
-        "userId": "usr_7fb63252-1681-4a5f-9fe6-31b75193fa27",
-        "displayName": "kohadachan"
-      },
-      {
         "userId": "usr_bcc5a7c8-8537-49bc-8452-38ba3f3d77f9",
         "displayName": "Kryti_N"
-      },
-      {
-        "userId": "usr_5336f8d4-8716-448f-a773-35196036b110",
-        "displayName": "Llamahat"
       },
       {
         "userId": "usr_ca1dbc7b-7b20-4f45-ba0c-28f70f0c583c",
@@ -2403,10 +2383,6 @@
       {
         "userId": "usr_c0f7de09-60c5-4eb0-b6bc-e18a1b873bc4",
         "displayName": "JustARandom_"
-      },
-      {
-        "userId": "usr_5336f8d4-8716-448f-a773-35196036b110",
-        "displayName": "Llamahat"
       },
       {
         "userId": "usr_6ad1ebe3-5153-4bcf-be3d-f59caeaf48fe",
