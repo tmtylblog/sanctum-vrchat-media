@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:13:17.966Z",
+  "generated": "2026-12-11T19:13:46.161Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -147,10 +147,6 @@
       {
         "userId": "usr_7023d326-083f-41fe-a3e9-27ea303b50c5",
         "displayName": "Slothcast"
-      },
-      {
-        "userId": "usr_e9217838-7cd9-4475-9e55-36cf58896cca",
-        "displayName": "SoftlySteph"
       },
       {
         "userId": "usr_4521538e-a32c-41ac-9f98-ad987c52c412",
@@ -2395,10 +2391,6 @@
         "displayName": "EllieXY"
       },
       {
-        "userId": "usr_b48924b2-f2c4-4d4f-9b34-3742f9924490",
-        "displayName": "EveningSleepy"
-      },
-      {
         "userId": "usr_0941040e-0c07-4a37-8775-4b41add45fee",
         "displayName": "flowersoul-"
       },
@@ -2685,10 +2677,6 @@
       {
         "userId": "usr_e1f691ce-65c4-42e8-bef8-98db8a19a3e6",
         "displayName": "EllieXY"
-      },
-      {
-        "userId": "usr_b48924b2-f2c4-4d4f-9b34-3742f9924490",
-        "displayName": "EveningSleepy"
       },
       {
         "userId": "usr_0941040e-0c07-4a37-8775-4b41add45fee",
