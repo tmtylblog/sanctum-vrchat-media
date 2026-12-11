@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:13:46.161Z",
+  "generated": "2026-12-11T19:14:12.974Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -77,10 +77,6 @@
         "displayName": "EllieXY"
       },
       {
-        "userId": "usr_b48924b2-f2c4-4d4f-9b34-3742f9924490",
-        "displayName": "EveningSleepy"
-      },
-      {
         "userId": "usr_0941040e-0c07-4a37-8775-4b41add45fee",
         "displayName": "flowersoul-"
       },
@@ -91,10 +87,6 @@
       {
         "userId": "usr_61478e81-2353-40bf-a107-a3f2d4690fdc",
         "displayName": "G-Catz"
-      },
-      {
-        "userId": "usr_40be82e7-f7d5-4548-b314-3fc7b26d22ee",
-        "displayName": "Hackebein"
       },
       {
         "userId": "usr_f69982c2-919b-4420-bd3a-2c57eb970f67",
@@ -261,10 +253,6 @@
     ],
     "Admin": [
       {
-        "userId": "usr_97b6e256-c441-4dde-9cb9-f29f78727f1d",
-        "displayName": "MUZZ_"
-      },
-      {
         "userId": "usr_6ad1ebe3-5153-4bcf-be3d-f59caeaf48fe",
         "displayName": "Null_Omen"
       },
@@ -305,10 +293,6 @@
       {
         "userId": "usr_ca1dbc7b-7b20-4f45-ba0c-28f70f0c583c",
         "displayName": "Luxifinity"
-      },
-      {
-        "userId": "usr_97b6e256-c441-4dde-9cb9-f29f78727f1d",
-        "displayName": "MUZZ_"
       },
       {
         "userId": "usr_6ad1ebe3-5153-4bcf-be3d-f59caeaf48fe",
@@ -2407,10 +2391,6 @@
         "displayName": "Gaming Skoot"
       },
       {
-        "userId": "usr_40be82e7-f7d5-4548-b314-3fc7b26d22ee",
-        "displayName": "Hackebein"
-      },
-      {
         "userId": "usr_f69982c2-919b-4420-bd3a-2c57eb970f67",
         "displayName": "Ironstrom"
       },
@@ -2469,10 +2449,6 @@
       {
         "userId": "usr_c1afe468-85a1-4e0d-9fc5-a3a7e3ab3c2b",
         "displayName": "Mixieǃ"
-      },
-      {
-        "userId": "usr_97b6e256-c441-4dde-9cb9-f29f78727f1d",
-        "displayName": "MUZZ_"
       },
       {
         "userId": "usr_6ad1ebe3-5153-4bcf-be3d-f59caeaf48fe",
@@ -2597,10 +2573,6 @@
         "displayName": "Mixieǃ"
       },
       {
-        "userId": "usr_97b6e256-c441-4dde-9cb9-f29f78727f1d",
-        "displayName": "MUZZ_"
-      },
-      {
         "userId": "usr_6ad1ebe3-5153-4bcf-be3d-f59caeaf48fe",
         "displayName": "Null_Omen"
       },
@@ -2685,10 +2657,6 @@
       {
         "userId": "usr_70cb0794-431f-4a3b-aca2-6ba94221f9cf",
         "displayName": "furedy"
-      },
-      {
-        "userId": "usr_40be82e7-f7d5-4548-b314-3fc7b26d22ee",
-        "displayName": "Hackebein"
       },
       {
         "userId": "usr_f69982c2-919b-4420-bd3a-2c57eb970f67",
