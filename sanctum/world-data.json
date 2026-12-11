@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T19:00:30.497Z",
+  "generated": "2026-12-11T00:08:25.526Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -2989,10 +2989,6 @@
         "displayName": "AznManDown"
       },
       {
-        "userId": "usr_6c78504c-c857-4a2f-b85d-ce55f3fc5d4b",
-        "displayName": "Azzy123"
-      },
-      {
         "userId": "usr_4c002462-8b84-4c8f-a238-2ee5a0ffd053",
         "displayName": "Blackstr"
       },
@@ -3497,10 +3493,6 @@
         "displayName": "AznManDown"
       },
       {
-        "userId": "usr_6c78504c-c857-4a2f-b85d-ce55f3fc5d4b",
-        "displayName": "Azzy123"
-      },
-      {
         "userId": "usr_4c002462-8b84-4c8f-a238-2ee5a0ffd053",
         "displayName": "Blackstr"
       },
@@ -4001,10 +3993,6 @@
       {
         "userId": "usr_b4e996ed-3eeb-4c80-9548-fec22e8c9f08",
         "displayName": "AznManDown"
-      },
-      {
-        "userId": "usr_6c78504c-c857-4a2f-b85d-ce55f3fc5d4b",
-        "displayName": "Azzy123"
       },
       {
         "userId": "usr_4c002462-8b84-4c8f-a238-2ee5a0ffd053",
@@ -4815,10 +4803,6 @@
         "displayName": "AznManDown"
       },
       {
-        "userId": "usr_6c78504c-c857-4a2f-b85d-ce55f3fc5d4b",
-        "displayName": "Azzy123"
-      },
-      {
         "userId": "usr_4c002462-8b84-4c8f-a238-2ee5a0ffd053",
         "displayName": "Blackstr"
       },
@@ -5319,10 +5303,6 @@
       {
         "userId": "usr_b4e996ed-3eeb-4c80-9548-fec22e8c9f08",
         "displayName": "AznManDown"
-      },
-      {
-        "userId": "usr_6c78504c-c857-4a2f-b85d-ce55f3fc5d4b",
-        "displayName": "Azzy123"
       },
       {
         "userId": "usr_4c002462-8b84-4c8f-a238-2ee5a0ffd053",
