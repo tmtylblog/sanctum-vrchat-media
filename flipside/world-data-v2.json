@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T19:20:42.799Z",
-  "revision": 1797016842,
+  "generatedAt": "2026-12-11T19:21:08.213Z",
+  "revision": 1797016868,
   "hash": {
     "saltVersion": "default"
   },
@@ -23,8 +23,7 @@
       "735a8d46c9aed90c",
       "7c29d434d736dced",
       "972db289ead792b1",
-      "b9eb58e22fdad22f",
-      "dea0be1346aa7812"
+      "b9eb58e22fdad22f"
     ],
     "Moderator": [
       "035e00134eacb1c0",
@@ -32,15 +31,12 @@
       "7c29d434d736dced",
       "972db289ead792b1",
       "9f9e2df5ad8197ba",
-      "b9eb58e22fdad22f",
-      "dea0be1346aa7812"
+      "b9eb58e22fdad22f"
     ],
     "Staff": [
       "0232e52ef0b6269c",
       "035e00134eacb1c0",
       "058a07981462faa2",
-      "1138593c2b58c48e",
-      "12a1d16051f2a8e7",
       "23b5f26a33d7c5a9",
       "2855806437b741ed",
       "333429849d4104b3",
@@ -48,7 +44,6 @@
       "390184dd9af99d7a",
       "39279b523df9a875",
       "54d93bc12a80de40",
-      "64e5250dde02ed74",
       "70278a8304e13a18",
       "735a8d46c9aed90c",
       "7c29d434d736dced",
@@ -60,17 +55,14 @@
       "c50567f55cce0de5",
       "c721effb4980a713",
       "ce47d6e1170b0975",
-      "dea0be1346aa7812",
       "f164e019eb56dbc3",
       "f54e64ea831f2bc9"
     ],
     "Dancer": [
       "0232e52ef0b6269c",
-      "1138593c2b58c48e",
       "2855806437b741ed",
       "333429849d4104b3",
       "390184dd9af99d7a",
-      "64e5250dde02ed74",
       "70278a8304e13a18",
       "735a8d46c9aed90c",
       "b240400dc0ac13f9",
@@ -718,7 +710,6 @@
     "Host": [
       "049dad8ba856b53c",
       "2152f9fb6fe55731",
-      "28c74159219e6b26",
       "36f612964fe9efaa",
       "5577ed6a33687434",
       "cc1f82cbcd2fc0d5",
@@ -728,7 +719,6 @@
     "Moderator": [
       "1b15e3b82b9d7272",
       "2152f9fb6fe55731",
-      "28c74159219e6b26",
       "5577ed6a33687434",
       "cc1f82cbcd2fc0d5",
       "f84663436399102d",
@@ -740,19 +730,15 @@
       "1b15e3b82b9d7272",
       "2152f9fb6fe55731",
       "21a0f5484dffa052",
-      "28c74159219e6b26",
       "36f612964fe9efaa",
-      "3b62f292aee723fa",
       "44b51c67a0cd35ac",
       "465967755ca727fa",
-      "4f57f77b17fef01a",
       "5577ed6a33687434",
       "5c151ec94f023c33",
       "614296bcaaec659d",
       "6809f9dc7887579c",
       "6a19c1b50b292d4a",
       "7b30236ccae05d31",
-      "89ab2b704e1ba528",
       "8bf7da15e695e114",
       "906f2f0b34d04613",
       "9537082cdee38d23",
@@ -766,10 +752,8 @@
     "Dancer": [
       "2152f9fb6fe55731",
       "21a0f5484dffa052",
-      "3b62f292aee723fa",
       "44b51c67a0cd35ac",
       "465967755ca727fa",
-      "4f57f77b17fef01a",
       "614296bcaaec659d",
       "6809f9dc7887579c",
       "9537082cdee38d23",
@@ -1421,10 +1405,7 @@
       "Misosa",
       "Nyan-Cyan",
       "SillyStitches",
-      "Slothcast",
-      "おきらくモウモウ",
-      "ツクヨミ`",
-      "ハニーBEE"
+      "Slothcast"
     ]
   },
   "supporterNames": {
