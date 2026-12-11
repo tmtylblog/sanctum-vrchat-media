@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:19:44.735Z",
+  "generated": "2026-12-11T19:20:13.179Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -61,10 +61,6 @@
         "displayName": "ItsRiko"
       },
       {
-        "userId": "usr_dcb302e4-fea9-498b-accb-90f62e95b02f",
-        "displayName": "Jᴜzo"
-      },
-      {
         "userId": "usr_36bd5a41-3e47-40c4-b937-78e892912d5e",
         "displayName": "Katyzon"
       },
@@ -75,10 +71,6 @@
       {
         "userId": "usr_b8c1785e-fea6-4024-b536-c8ade20970aa",
         "displayName": "Nyan-Cyan"
-      },
-      {
-        "userId": "usr_70221641-74ac-41c3-b5b0-13e8f379f788",
-        "displayName": "O_nO"
       },
       {
         "userId": "usr_fdc56282-1712-4e2a-a15c-afe5b6e40e23",
@@ -2211,10 +2203,6 @@
         "displayName": "ju․no"
       },
       {
-        "userId": "usr_dcb302e4-fea9-498b-accb-90f62e95b02f",
-        "displayName": "Jᴜzo"
-      },
-      {
         "userId": "usr_36bd5a41-3e47-40c4-b937-78e892912d5e",
         "displayName": "Katyzon"
       },
@@ -2237,10 +2225,6 @@
       {
         "userId": "usr_b8c1785e-fea6-4024-b536-c8ade20970aa",
         "displayName": "Nyan-Cyan"
-      },
-      {
-        "userId": "usr_70221641-74ac-41c3-b5b0-13e8f379f788",
-        "displayName": "O_nO"
       },
       {
         "userId": "usr_a97e6118-0a6d-4a96-9d29-d6690d33b2a0",
@@ -2359,10 +2343,6 @@
         "displayName": "ItsRiko"
       },
       {
-        "userId": "usr_dcb302e4-fea9-498b-accb-90f62e95b02f",
-        "displayName": "Jᴜzo"
-      },
-      {
         "userId": "usr_36bd5a41-3e47-40c4-b937-78e892912d5e",
         "displayName": "Katyzon"
       },
@@ -2371,20 +2351,12 @@
         "displayName": "Misosa"
       },
       {
-        "userId": "usr_70221641-74ac-41c3-b5b0-13e8f379f788",
-        "displayName": "O_nO"
-      },
-      {
         "userId": "usr_fdc56282-1712-4e2a-a15c-afe5b6e40e23",
         "displayName": "SillyStitches"
       },
       {
         "userId": "usr_aee101c1-9ec1-4446-91d0-8508f56ba5d3",
         "displayName": "おきらくモウモウ"
-      },
-      {
-        "userId": "usr_70ae5797-a56d-416d-b84c-1a0b05ec7ced",
-        "displayName": "おさめなルナ"
       },
       {
         "userId": "usr_ea92af73-8b90-4383-a21c-8891b70f4601",
