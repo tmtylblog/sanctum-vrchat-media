@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:20:13.179Z",
+  "generated": "2026-12-11T19:20:40.889Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -21,16 +21,8 @@
         "displayName": "-Anks-"
       },
       {
-        "userId": "usr_02d3858e-ae05-4d7e-a565-7ffa11e3b18f",
-        "displayName": "~Xia~"
-      },
-      {
         "userId": "usr_5ec8b436-4c68-4421-a038-ce5788d43502",
         "displayName": "AcChosen"
-      },
-      {
-        "userId": "usr_172bd6d5-bbb9-4fb6-8fa5-dde88985fa06",
-        "displayName": "AizenDove"
       },
       {
         "userId": "usr_a02a7604-ca82-4802-a465-a5f553a72556",
@@ -39,10 +31,6 @@
       {
         "userId": "usr_4a32a74c-70e2-4460-a2b2-b7381e6589ae",
         "displayName": "Bookieson"
-      },
-      {
-        "userId": "usr_b5010f84-189c-4575-ac76-acdd1603a49a",
-        "displayName": "De5t1ny_vr"
       },
       {
         "userId": "usr_0941040e-0c07-4a37-8775-4b41add45fee",
@@ -83,10 +71,6 @@
       {
         "userId": "usr_aee101c1-9ec1-4446-91d0-8508f56ba5d3",
         "displayName": "おきらくモウモウ"
-      },
-      {
-        "userId": "usr_70ae5797-a56d-416d-b84c-1a0b05ec7ced",
-        "displayName": "おさめなルナ"
       },
       {
         "userId": "usr_ea92af73-8b90-4383-a21c-8891b70f4601",
@@ -2147,16 +2131,8 @@
         "displayName": "-Tachyon-"
       },
       {
-        "userId": "usr_02d3858e-ae05-4d7e-a565-7ffa11e3b18f",
-        "displayName": "~Xia~"
-      },
-      {
         "userId": "usr_5ec8b436-4c68-4421-a038-ce5788d43502",
         "displayName": "AcChosen"
-      },
-      {
-        "userId": "usr_172bd6d5-bbb9-4fb6-8fa5-dde88985fa06",
-        "displayName": "AizenDove"
       },
       {
         "userId": "usr_a02a7604-ca82-4802-a465-a5f553a72556",
@@ -2165,10 +2141,6 @@
       {
         "userId": "usr_4a32a74c-70e2-4460-a2b2-b7381e6589ae",
         "displayName": "Bookieson"
-      },
-      {
-        "userId": "usr_b5010f84-189c-4575-ac76-acdd1603a49a",
-        "displayName": "De5t1ny_vr"
       },
       {
         "userId": "usr_06827b9e-5e46-494a-b26c-926c24dc4420",
@@ -2251,10 +2223,6 @@
         "displayName": "おきらくモウモウ"
       },
       {
-        "userId": "usr_70ae5797-a56d-416d-b84c-1a0b05ec7ced",
-        "displayName": "おさめなルナ"
-      },
-      {
         "userId": "usr_ea92af73-8b90-4383-a21c-8891b70f4601",
         "displayName": "ツクヨミ`"
       },
@@ -2307,24 +2275,12 @@
         "displayName": "-Anks-"
       },
       {
-        "userId": "usr_02d3858e-ae05-4d7e-a565-7ffa11e3b18f",
-        "displayName": "~Xia~"
-      },
-      {
         "userId": "usr_5ec8b436-4c68-4421-a038-ce5788d43502",
         "displayName": "AcChosen"
       },
       {
-        "userId": "usr_172bd6d5-bbb9-4fb6-8fa5-dde88985fa06",
-        "displayName": "AizenDove"
-      },
-      {
         "userId": "usr_4a32a74c-70e2-4460-a2b2-b7381e6589ae",
         "displayName": "Bookieson"
-      },
-      {
-        "userId": "usr_b5010f84-189c-4575-ac76-acdd1603a49a",
-        "displayName": "De5t1ny_vr"
       },
       {
         "userId": "usr_0941040e-0c07-4a37-8775-4b41add45fee",
@@ -2361,10 +2317,6 @@
       {
         "userId": "usr_ea92af73-8b90-4383-a21c-8891b70f4601",
         "displayName": "ツクヨミ`"
-      },
-      {
-        "userId": "usr_e5442f04-94db-4332-9fa9-c8309cbf85fb",
-        "displayName": "ハニーBEE"
       }
     ],
     "Supporter": [
