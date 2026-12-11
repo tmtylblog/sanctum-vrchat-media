@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T19:22:03.637Z",
-  "revision": 1797016923,
+  "generatedAt": "2026-12-11T19:22:28.521Z",
+  "revision": 1797016948,
   "hash": {
     "saltVersion": "default"
   },
@@ -38,7 +38,6 @@
       "035e00134eacb1c0",
       "058a07981462faa2",
       "23b5f26a33d7c5a9",
-      "390184dd9af99d7a",
       "39279b523df9a875",
       "54d93bc12a80de40",
       "735a8d46c9aed90c",
@@ -51,7 +50,6 @@
     ],
     "Dancer": [
       "0232e52ef0b6269c",
-      "390184dd9af99d7a",
       "735a8d46c9aed90c"
     ],
     "Traveler": [
@@ -716,7 +714,6 @@
       "5577ed6a33687434",
       "5c151ec94f023c33",
       "614296bcaaec659d",
-      "6809f9dc7887579c",
       "6a19c1b50b292d4a",
       "8bf7da15e695e114",
       "906f2f0b34d04613",
@@ -726,8 +723,7 @@
     ],
     "Dancer": [
       "2152f9fb6fe55731",
-      "614296bcaaec659d",
-      "6809f9dc7887579c"
+      "614296bcaaec659d"
     ],
     "Traveler": [
       "0074986afa2fd9e2",
@@ -1361,7 +1357,6 @@
       "〔レン〕"
     ],
     "Performer": [
-      "-Anks-",
       "AcChosen",
       "furedy",
       "Nyan-Cyan",
