@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:18:25.570Z",
+  "generated": "2026-12-11T19:18:51.277Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -31,10 +31,6 @@
       {
         "userId": "usr_172bd6d5-bbb9-4fb6-8fa5-dde88985fa06",
         "displayName": "AizenDove"
-      },
-      {
-        "userId": "usr_617040d8-3560-497a-a38f-bdb274ba4ee5",
-        "displayName": "AyumiKoi"
       },
       {
         "userId": "usr_a02a7604-ca82-4802-a465-a5f553a72556",
@@ -139,10 +135,6 @@
         "displayName": "domebot2-aggregator b54b"
       },
       {
-        "userId": "usr_c0f7de09-60c5-4eb0-b6bc-e18a1b873bc4",
-        "displayName": "JustARandom_"
-      },
-      {
         "userId": "usr_ca1dbc7b-7b20-4f45-ba0c-28f70f0c583c",
         "displayName": "Luxifinity"
       },
@@ -171,10 +163,6 @@
       {
         "userId": "usr_de2a1378-8583-46ac-9c20-559f6e72639d",
         "displayName": "domebot2"
-      },
-      {
-        "userId": "usr_c0f7de09-60c5-4eb0-b6bc-e18a1b873bc4",
-        "displayName": "JustARandom_"
       },
       {
         "userId": "usr_ca1dbc7b-7b20-4f45-ba0c-28f70f0c583c",
@@ -2195,10 +2183,6 @@
         "displayName": "AizenDove"
       },
       {
-        "userId": "usr_617040d8-3560-497a-a38f-bdb274ba4ee5",
-        "displayName": "AyumiKoi"
-      },
-      {
         "userId": "usr_a02a7604-ca82-4802-a465-a5f553a72556",
         "displayName": "beesha"
       },
@@ -2241,10 +2225,6 @@
       {
         "userId": "usr_0021bf6c-901e-4db7-87ba-031cb31e165e",
         "displayName": "ju․no"
-      },
-      {
-        "userId": "usr_c0f7de09-60c5-4eb0-b6bc-e18a1b873bc4",
-        "displayName": "JustARandom_"
       },
       {
         "userId": "usr_dcb302e4-fea9-498b-accb-90f62e95b02f",
@@ -2345,10 +2325,6 @@
         "displayName": "domebot2-aggregator b54b"
       },
       {
-        "userId": "usr_c0f7de09-60c5-4eb0-b6bc-e18a1b873bc4",
-        "displayName": "JustARandom_"
-      },
-      {
         "userId": "usr_6ad1ebe3-5153-4bcf-be3d-f59caeaf48fe",
         "displayName": "Null_Omen"
       },
@@ -2389,10 +2365,6 @@
       {
         "userId": "usr_172bd6d5-bbb9-4fb6-8fa5-dde88985fa06",
         "displayName": "AizenDove"
-      },
-      {
-        "userId": "usr_617040d8-3560-497a-a38f-bdb274ba4ee5",
-        "displayName": "AyumiKoi"
       },
       {
         "userId": "usr_4a32a74c-70e2-4460-a2b2-b7381e6589ae",
