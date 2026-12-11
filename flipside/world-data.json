@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:14:12.974Z",
+  "generated": "2026-12-11T19:14:40.042Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -31,10 +31,6 @@
       {
         "userId": "usr_2805613d-ff9c-4120-82c6-7d5f4364ae07",
         "displayName": "〔レン〕"
-      },
-      {
-        "userId": "usr_168e3855-53b5-43d7-b625-53e6a66606fb",
-        "displayName": "~ Envy ~"
       },
       {
         "userId": "usr_02d3858e-ae05-4d7e-a565-7ffa11e3b18f",
@@ -83,10 +79,6 @@
       {
         "userId": "usr_70cb0794-431f-4a3b-aca2-6ba94221f9cf",
         "displayName": "furedy"
-      },
-      {
-        "userId": "usr_61478e81-2353-40bf-a107-a3f2d4690fdc",
-        "displayName": "G-Catz"
       },
       {
         "userId": "usr_f69982c2-919b-4420-bd3a-2c57eb970f67",
@@ -175,10 +167,6 @@
         "displayName": "〔レン〕"
       },
       {
-        "userId": "usr_168e3855-53b5-43d7-b625-53e6a66606fb",
-        "displayName": "~ Envy ~"
-      },
-      {
         "userId": "usr_5ec8b436-4c68-4421-a038-ce5788d43502",
         "displayName": "AcChosen"
       },
@@ -201,10 +189,6 @@
       {
         "userId": "usr_f48a23e4-098f-4e18-b06f-110ddd2bb54b",
         "displayName": "domebot2-aggregator b54b"
-      },
-      {
-        "userId": "usr_61478e81-2353-40bf-a107-a3f2d4690fdc",
-        "displayName": "G-Catz"
       },
       {
         "userId": "usr_4d7a2386-6085-4013-ba6a-bb76ed47badb",
@@ -2307,10 +2291,6 @@
         "displayName": "〔レン〕"
       },
       {
-        "userId": "usr_168e3855-53b5-43d7-b625-53e6a66606fb",
-        "displayName": "~ Envy ~"
-      },
-      {
         "userId": "usr_02d3858e-ae05-4d7e-a565-7ffa11e3b18f",
         "displayName": "~Xia~"
       },
@@ -2381,10 +2361,6 @@
       {
         "userId": "usr_70cb0794-431f-4a3b-aca2-6ba94221f9cf",
         "displayName": "furedy"
-      },
-      {
-        "userId": "usr_61478e81-2353-40bf-a107-a3f2d4690fdc",
-        "displayName": "G-Catz"
       },
       {
         "userId": "usr_4d7a2386-6085-4013-ba6a-bb76ed47badb",
@@ -2553,10 +2529,6 @@
         "displayName": "domebot2-aggregator b54b"
       },
       {
-        "userId": "usr_61478e81-2353-40bf-a107-a3f2d4690fdc",
-        "displayName": "G-Catz"
-      },
-      {
         "userId": "usr_4d7a2386-6085-4013-ba6a-bb76ed47badb",
         "displayName": "Gaming Skoot"
       },
@@ -2613,10 +2585,6 @@
       {
         "userId": "usr_2805613d-ff9c-4120-82c6-7d5f4364ae07",
         "displayName": "〔レン〕"
-      },
-      {
-        "userId": "usr_168e3855-53b5-43d7-b625-53e6a66606fb",
-        "displayName": "~ Envy ~"
       },
       {
         "userId": "usr_02d3858e-ae05-4d7e-a565-7ffa11e3b18f",
