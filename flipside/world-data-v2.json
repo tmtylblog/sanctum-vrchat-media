@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T23:37:31.848Z",
-  "revision": 1797032251,
+  "generatedAt": "2026-12-12T15:12:24.682Z",
+  "revision": 1797088344,
   "hash": {
     "saltVersion": "default"
   },
@@ -3122,7 +3122,7 @@
       {
         "index": 7,
         "url": "https://tmtylblog.github.io/sanctum-vrchat-media/sanctum/posters/atlas_7.jpg",
-        "posterCount": 2
+        "posterCount": 1
       }
     ]
   },
