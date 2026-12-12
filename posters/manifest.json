@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T15:43:54.740Z",
+  "generated": "2026-12-12T15:45:10.029Z",
   "atlases": [
     {
       "index": 0,
@@ -35,6 +35,11 @@
       "index": 6,
       "url": "https://tmtylblog.github.io/sanctum-vrchat-media/posters/atlas_6.jpg",
       "posterCount": 9
+    },
+    {
+      "index": 7,
+      "url": "https://tmtylblog.github.io/sanctum-vrchat-media/posters/atlas_7.jpg",
+      "posterCount": 5
     }
   ],
   "cellSize": {
