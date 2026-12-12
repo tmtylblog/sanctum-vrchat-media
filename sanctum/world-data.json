@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T15:19:14.320Z",
+  "generated": "2026-12-12T15:20:16.622Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -6396,11 +6396,6 @@
         "index": 4,
         "url": "https://tmtylblog.github.io/sanctum-vrchat-media/sanctum/posters/atlas_4.jpg",
         "posterCount": 9
-      },
-      {
-        "index": 5,
-        "url": "https://tmtylblog.github.io/sanctum-vrchat-media/sanctum/posters/atlas_5.jpg",
-        "posterCount": 9
       }
     ]
   },
@@ -7048,67 +7043,67 @@
       {
         "slotIndex": 23,
         "filled": true,
-        "atlasIndex": 5,
-        "gridRow": 0,
-        "gridCol": 0
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       }
     ],
     "balcony": [
       {
         "slotIndex": 0,
         "filled": true,
-        "atlasIndex": 5,
-        "gridRow": 0,
-        "gridCol": 1
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 1,
         "filled": true,
-        "atlasIndex": 5,
-        "gridRow": 0,
-        "gridCol": 2
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 2,
         "filled": true,
-        "atlasIndex": 5,
-        "gridRow": 1,
-        "gridCol": 0
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 3,
         "filled": true,
-        "atlasIndex": 5,
-        "gridRow": 1,
-        "gridCol": 1
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 4,
         "filled": true,
-        "atlasIndex": 5,
-        "gridRow": 1,
-        "gridCol": 2
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 5,
         "filled": true,
-        "atlasIndex": 5,
-        "gridRow": 2,
-        "gridCol": 0
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 6,
         "filled": true,
-        "atlasIndex": 5,
-        "gridRow": 2,
-        "gridCol": 1
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 7,
         "filled": true,
-        "atlasIndex": 5,
-        "gridRow": 2,
-        "gridCol": 2
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 8,
