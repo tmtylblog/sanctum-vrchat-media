@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T15:44:39.417Z",
-  "revision": 1797090279,
+  "generatedAt": "2026-12-12T15:45:39.987Z",
+  "revision": 1797090339,
   "hash": {
     "saltVersion": "default"
   },
@@ -3432,11 +3432,6 @@
         "index": 5,
         "url": "https://tmtylblog.github.io/sanctum-vrchat-media/sanctum/posters/atlas_5.jpg",
         "posterCount": 9
-      },
-      {
-        "index": 6,
-        "url": "https://tmtylblog.github.io/sanctum-vrchat-media/sanctum/posters/atlas_6.jpg",
-        "posterCount": 9
       }
     ]
   },
@@ -3951,142 +3946,142 @@
       {
         "slotIndex": 4,
         "filled": true,
-        "atlasIndex": -1,
-        "gridRow": -1,
-        "gridCol": -1
+        "atlasIndex": 3,
+        "gridRow": 0,
+        "gridCol": 1
       },
       {
         "slotIndex": 5,
         "filled": true,
-        "atlasIndex": -1,
-        "gridRow": -1,
-        "gridCol": -1
+        "atlasIndex": 3,
+        "gridRow": 0,
+        "gridCol": 2
       },
       {
         "slotIndex": 6,
         "filled": true,
         "atlasIndex": 3,
-        "gridRow": 0,
-        "gridCol": 2
+        "gridRow": 1,
+        "gridCol": 0
       },
       {
         "slotIndex": 7,
         "filled": true,
         "atlasIndex": 3,
         "gridRow": 1,
-        "gridCol": 0
+        "gridCol": 1
       },
       {
         "slotIndex": 8,
         "filled": true,
         "atlasIndex": 3,
         "gridRow": 1,
-        "gridCol": 1
+        "gridCol": 2
       },
       {
         "slotIndex": 9,
         "filled": true,
         "atlasIndex": 3,
-        "gridRow": 1,
-        "gridCol": 2
+        "gridRow": 2,
+        "gridCol": 0
       },
       {
         "slotIndex": 10,
         "filled": true,
         "atlasIndex": 3,
         "gridRow": 2,
-        "gridCol": 0
+        "gridCol": 1
       },
       {
         "slotIndex": 11,
         "filled": true,
         "atlasIndex": 3,
         "gridRow": 2,
-        "gridCol": 1
+        "gridCol": 2
       },
       {
         "slotIndex": 12,
         "filled": true,
-        "atlasIndex": 3,
-        "gridRow": 2,
-        "gridCol": 2
+        "atlasIndex": 4,
+        "gridRow": 0,
+        "gridCol": 0
       },
       {
         "slotIndex": 13,
         "filled": true,
         "atlasIndex": 4,
         "gridRow": 0,
-        "gridCol": 0
+        "gridCol": 1
       },
       {
         "slotIndex": 14,
-        "filled": true,
-        "atlasIndex": -1,
-        "gridRow": -1,
-        "gridCol": -1
-      },
-      {
-        "slotIndex": 15,
         "filled": true,
         "atlasIndex": 4,
         "gridRow": 0,
         "gridCol": 2
       },
       {
+        "slotIndex": 15,
+        "filled": true,
+        "atlasIndex": 4,
+        "gridRow": 1,
+        "gridCol": 0
+      },
+      {
         "slotIndex": 16,
-        "filled": false,
-        "atlasIndex": -1,
-        "gridRow": -1,
-        "gridCol": -1
+        "filled": true,
+        "atlasIndex": 4,
+        "gridRow": 1,
+        "gridCol": 1
       },
       {
         "slotIndex": 17,
         "filled": true,
         "atlasIndex": 4,
         "gridRow": 1,
-        "gridCol": 1
+        "gridCol": 2
       },
       {
         "slotIndex": 18,
         "filled": true,
         "atlasIndex": 4,
-        "gridRow": 1,
-        "gridCol": 2
+        "gridRow": 2,
+        "gridCol": 0
       },
       {
         "slotIndex": 19,
         "filled": true,
         "atlasIndex": 4,
         "gridRow": 2,
-        "gridCol": 0
+        "gridCol": 1
       },
       {
         "slotIndex": 20,
         "filled": true,
         "atlasIndex": 4,
         "gridRow": 2,
-        "gridCol": 1
-      },
-      {
-        "slotIndex": 21,
-        "filled": true,
-        "atlasIndex": 4,
-        "gridRow": 2,
         "gridCol": 2
       },
       {
-        "slotIndex": 22,
+        "slotIndex": 21,
         "filled": true,
         "atlasIndex": 5,
         "gridRow": 0,
         "gridCol": 0
       },
       {
-        "slotIndex": 23,
+        "slotIndex": 22,
         "filled": true,
         "atlasIndex": 5,
         "gridRow": 0,
         "gridCol": 1
+      },
+      {
+        "slotIndex": 23,
+        "filled": true,
+        "atlasIndex": 5,
+        "gridRow": 0,
+        "gridCol": 2
       }
     ],
     "balcony": [
@@ -4094,169 +4089,169 @@
         "slotIndex": 0,
         "filled": true,
         "atlasIndex": 5,
-        "gridRow": 0,
-        "gridCol": 2
+        "gridRow": 1,
+        "gridCol": 0
       },
       {
         "slotIndex": 1,
         "filled": true,
         "atlasIndex": 5,
         "gridRow": 1,
-        "gridCol": 0
+        "gridCol": 1
       },
       {
         "slotIndex": 2,
         "filled": true,
         "atlasIndex": 5,
         "gridRow": 1,
-        "gridCol": 1
+        "gridCol": 2
       },
       {
         "slotIndex": 3,
         "filled": true,
         "atlasIndex": 5,
-        "gridRow": 1,
-        "gridCol": 2
+        "gridRow": 2,
+        "gridCol": 0
       },
       {
         "slotIndex": 4,
         "filled": true,
         "atlasIndex": 5,
         "gridRow": 2,
-        "gridCol": 0
+        "gridCol": 1
       },
       {
         "slotIndex": 5,
         "filled": true,
         "atlasIndex": 5,
         "gridRow": 2,
-        "gridCol": 1
+        "gridCol": 2
       },
       {
         "slotIndex": 6,
         "filled": true,
-        "atlasIndex": 5,
-        "gridRow": 2,
-        "gridCol": 2
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 7,
         "filled": true,
-        "atlasIndex": 6,
-        "gridRow": 0,
-        "gridCol": 0
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 8,
         "filled": true,
-        "atlasIndex": 6,
-        "gridRow": 0,
-        "gridCol": 1
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 9,
         "filled": true,
-        "atlasIndex": 6,
-        "gridRow": 0,
-        "gridCol": 2
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 10,
         "filled": true,
-        "atlasIndex": 6,
-        "gridRow": 1,
-        "gridCol": 0
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 11,
         "filled": true,
-        "atlasIndex": 6,
-        "gridRow": 1,
-        "gridCol": 1
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 12,
         "filled": true,
-        "atlasIndex": 6,
-        "gridRow": 1,
-        "gridCol": 2
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 13,
         "filled": true,
-        "atlasIndex": 4,
-        "gridRow": 0,
-        "gridCol": 1
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 14,
         "filled": true,
-        "atlasIndex": 4,
-        "gridRow": 1,
-        "gridCol": 0
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 15,
         "filled": true,
-        "atlasIndex": 6,
-        "gridRow": 2,
-        "gridCol": 0
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 16,
         "filled": true,
-        "atlasIndex": 6,
-        "gridRow": 2,
-        "gridCol": 1
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 17,
         "filled": true,
-        "atlasIndex": 6,
-        "gridRow": 2,
-        "gridCol": 2
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 18,
         "filled": true,
-        "atlasIndex": 7,
-        "gridRow": 0,
-        "gridCol": 0
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 19,
         "filled": true,
-        "atlasIndex": 3,
-        "gridRow": 0,
-        "gridCol": 1
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 20,
         "filled": true,
-        "atlasIndex": 7,
-        "gridRow": 0,
-        "gridCol": 1
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 21,
         "filled": true,
-        "atlasIndex": 7,
-        "gridRow": 0,
-        "gridCol": 2
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 22,
         "filled": true,
-        "atlasIndex": 7,
-        "gridRow": 1,
-        "gridCol": 0
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       },
       {
         "slotIndex": 23,
         "filled": true,
-        "atlasIndex": 7,
-        "gridRow": 1,
-        "gridCol": 1
+        "atlasIndex": -1,
+        "gridRow": -1,
+        "gridCol": -1
       }
     ]
   },
