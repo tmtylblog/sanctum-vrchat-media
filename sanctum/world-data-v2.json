@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T21:01:05.356Z",
-  "revision": 1797282065,
+  "generatedAt": "2026-12-14T23:08:46.237Z",
+  "revision": 1797289726,
   "hash": {
     "saltVersion": "default"
   },
@@ -4279,8 +4279,8 @@
   },
   "vods": [],
   "worldControl": {
-    "v": 489,
-    "ts": "2026-12-14T16:10:00.043Z",
+    "v": 490,
+    "ts": "2026-12-14T23:08:44.029Z",
     "doors": {
       "frontDoor": false,
       "reactorDoor": false,
@@ -4298,9 +4298,9 @@
       "aux4": false,
       "aux5": false
     },
-    "eventActive": false,
-    "venue": null,
-    "venueName": null,
+    "eventActive": true,
+    "venue": 7,
+    "venueName": "Altar",
     "loadedVenues": [
       "Tribune",
       "Chapel",
