@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T23:30:26.333Z",
-  "revision": 1797118226,
+  "generatedAt": "2026-12-14T11:57:49.499Z",
+  "revision": 1797249469,
   "hash": {
     "saltVersion": "default"
   },
@@ -4269,8 +4269,8 @@
   },
   "vods": [],
   "worldControl": {
-    "v": 486,
-    "ts": "2026-12-04T05:57:40.746Z",
+    "v": 487,
+    "ts": "2026-12-14T11:57:46.697Z",
     "doors": {
       "frontDoor": false,
       "reactorDoor": false,
@@ -4288,7 +4288,7 @@
       "aux4": false,
       "aux5": false
     },
-    "eventActive": false,
+    "eventActive": true,
     "venue": null,
     "venueName": null,
     "loadedVenues": [
