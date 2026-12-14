@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T14:35:59.915Z",
+  "generated": "2026-12-14T21:01:33.250Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -159,6 +159,10 @@
       {
         "userId": "usr_b69e5977-6c61-40f3-aca3-4633ebdc2129",
         "displayName": "-Dragoo-"
+      },
+      {
+        "userId": "usr_ff6b7103-8c31-4ad9-93e5-f17abacc4b0d",
+        "displayName": "-NØL-"
       },
       {
         "userId": "usr_f7e73ed2-a80f-4f03-b387-1a004ba77b95",
@@ -1577,6 +1581,10 @@
         "displayName": "SadiesX"
       },
       {
+        "userId": "usr_c110e8a6-445c-427c-9f46-6bdfad84bac4",
+        "displayName": "SakuVet樱佬"
+      },
+      {
         "userId": "usr_ea62353f-8f41-4dfd-b9cc-3c9bbae14216",
         "displayName": "SaturdaysAreForTheBoys"
       },
@@ -1599,6 +1607,10 @@
       {
         "userId": "usr_28957031-4914-4276-aa51-4ae5447346a3",
         "displayName": "ScoutLively"
+      },
+      {
+        "userId": "usr_d086d992-e212-4270-8e93-3a05bb83b4b0",
+        "displayName": "SEELE-TRINITAS"
       },
       {
         "userId": "usr_b7ebfc95-0237-4e36-b872-fecbcfb41db8",
@@ -1863,6 +1875,10 @@
       {
         "userId": "usr_ffc409e3-0aad-41e1-8159-8a813f71e79e",
         "displayName": "witherdWhisper"
+      },
+      {
+        "userId": "usr_f7901647-cd08-4d14-b888-262c0eb7b20b",
+        "displayName": "wtvRev"
       },
       {
         "userId": "usr_f663453e-b6b1-43d1-975d-ca9e8343a070",
