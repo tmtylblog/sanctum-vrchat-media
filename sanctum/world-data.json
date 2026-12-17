@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T23:00:39.756Z",
+  "generated": "2026-12-17T20:00:37.453Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -71,6 +71,10 @@
       {
         "userId": "usr_4a32a74c-70e2-4460-a2b2-b7381e6589ae",
         "displayName": "Bookieson"
+      },
+      {
+        "userId": "usr_d38b0f31-2265-4cc7-b32d-7d25e698ba1a",
+        "displayName": "Classyham"
       },
       {
         "userId": "usr_ffc7d2e8-335a-41c1-aaf7-4fc392aea212",
@@ -169,12 +173,20 @@
         "displayName": "O_nO"
       },
       {
+        "userId": "usr_e58ed146-c3a6-46db-86d9-5fd4eb66e293",
+        "displayName": "ＰＲＯＸＹ"
+      },
+      {
         "userId": "usr_fb022c9b-3d0b-40b7-a5bb-b903551d541a",
         "displayName": "rei_reika"
       },
       {
         "userId": "usr_fdc56282-1712-4e2a-a15c-afe5b6e40e23",
         "displayName": "SillyStitches"
+      },
+      {
+        "userId": "usr_5eaffa64-94bb-45b1-9681-b92d9cfe7ec3",
+        "displayName": "Sir Rose"
       },
       {
         "userId": "usr_cf6c438f-778b-469c-9621-be9d7616e625",
@@ -1187,6 +1199,10 @@
       {
         "userId": "usr_25310fdc-8b48-4543-ba7a-06153cde053c",
         "displayName": "jåyy"
+      },
+      {
+        "userId": "usr_806dd0a3-6720-4be7-ae25-fd7011ecdada",
+        "displayName": "Jenili"
       },
       {
         "userId": "usr_f8ceabc3-5ba5-4ef5-a45f-f917d48bb93b",
@@ -2459,6 +2475,10 @@
         "displayName": "CablesOnline"
       },
       {
+        "userId": "usr_d38b0f31-2265-4cc7-b32d-7d25e698ba1a",
+        "displayName": "Classyham"
+      },
+      {
         "userId": "usr_6f516a79-b3b1-4345-bc88-71a5bab77877",
         "displayName": "DashVR"
       },
@@ -2595,6 +2615,10 @@
         "displayName": "PammeMatth"
       },
       {
+        "userId": "usr_e58ed146-c3a6-46db-86d9-5fd4eb66e293",
+        "displayName": "ＰＲＯＸＹ"
+      },
+      {
         "userId": "usr_589a479b-80cf-42c4-92e4-63cbd900a82b",
         "displayName": "Rain_Iwa"
       },
@@ -2609,6 +2633,10 @@
       {
         "userId": "usr_fdc56282-1712-4e2a-a15c-afe5b6e40e23",
         "displayName": "SillyStitches"
+      },
+      {
+        "userId": "usr_5eaffa64-94bb-45b1-9681-b92d9cfe7ec3",
+        "displayName": "Sir Rose"
       },
       {
         "userId": "usr_cf6c438f-778b-469c-9621-be9d7616e625",
@@ -4513,6 +4541,10 @@
         "displayName": "CablesOnline"
       },
       {
+        "userId": "usr_d38b0f31-2265-4cc7-b32d-7d25e698ba1a",
+        "displayName": "Classyham"
+      },
+      {
         "userId": "usr_6f516a79-b3b1-4345-bc88-71a5bab77877",
         "displayName": "DashVR"
       },
@@ -4657,6 +4689,10 @@
         "displayName": "PROUD RACCOON"
       },
       {
+        "userId": "usr_e58ed146-c3a6-46db-86d9-5fd4eb66e293",
+        "displayName": "ＰＲＯＸＹ"
+      },
+      {
         "userId": "usr_589a479b-80cf-42c4-92e4-63cbd900a82b",
         "displayName": "Rain_Iwa"
       },
@@ -4675,6 +4711,10 @@
       {
         "userId": "usr_fdc56282-1712-4e2a-a15c-afe5b6e40e23",
         "displayName": "SillyStitches"
+      },
+      {
+        "userId": "usr_5eaffa64-94bb-45b1-9681-b92d9cfe7ec3",
+        "displayName": "Sir Rose"
       },
       {
         "userId": "usr_cf6c438f-778b-469c-9621-be9d7616e625",
