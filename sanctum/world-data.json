@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T17:43:07.296Z",
+  "generated": "2026-12-19T17:45:19.091Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -3321,6 +3321,10 @@
         "displayName": "ririruna"
       },
       {
+        "userId": "usr_3d3dcd84-b4d2-45cc-bef8-fb91aa7188f0",
+        "displayName": "RoboCat․"
+      },
+      {
         "userId": "usr_8b2b2aab-1604-4a91-88c9-db39c42d7c41",
         "displayName": "SANCTUM_STUDIO"
       },
@@ -3821,6 +3825,10 @@
         "displayName": "ririruna"
       },
       {
+        "userId": "usr_3d3dcd84-b4d2-45cc-bef8-fb91aa7188f0",
+        "displayName": "RoboCat․"
+      },
+      {
         "userId": "usr_8b2b2aab-1604-4a91-88c9-db39c42d7c41",
         "displayName": "SANCTUM_STUDIO"
       },
@@ -4317,6 +4325,10 @@
       {
         "userId": "usr_b49fc6a6-f63f-4985-b158-5c892e76875b",
         "displayName": "ririruna"
+      },
+      {
+        "userId": "usr_3d3dcd84-b4d2-45cc-bef8-fb91aa7188f0",
+        "displayName": "RoboCat․"
       },
       {
         "userId": "usr_8b2b2aab-1604-4a91-88c9-db39c42d7c41",
@@ -5135,6 +5147,10 @@
         "displayName": "ririruna"
       },
       {
+        "userId": "usr_3d3dcd84-b4d2-45cc-bef8-fb91aa7188f0",
+        "displayName": "RoboCat․"
+      },
+      {
         "userId": "usr_8b2b2aab-1604-4a91-88c9-db39c42d7c41",
         "displayName": "SANCTUM_STUDIO"
       },
@@ -5633,6 +5649,10 @@
         "displayName": "ririruna"
       },
       {
+        "userId": "usr_3d3dcd84-b4d2-45cc-bef8-fb91aa7188f0",
+        "displayName": "RoboCat․"
+      },
+      {
         "userId": "usr_8b2b2aab-1604-4a91-88c9-db39c42d7c41",
         "displayName": "SANCTUM_STUDIO"
       },
@@ -5995,6 +6015,10 @@
         "displayName": "rei_reika"
       },
       {
+        "userId": "usr_3d3dcd84-b4d2-45cc-bef8-fb91aa7188f0",
+        "displayName": "RoboCat․"
+      },
+      {
         "userId": "usr_8b2b2aab-1604-4a91-88c9-db39c42d7c41",
         "displayName": "SANCTUM_STUDIO"
       },
@@ -6307,6 +6331,10 @@
       {
         "userId": "usr_fb022c9b-3d0b-40b7-a5bb-b903551d541a",
         "displayName": "rei_reika"
+      },
+      {
+        "userId": "usr_3d3dcd84-b4d2-45cc-bef8-fb91aa7188f0",
+        "displayName": "RoboCat․"
       },
       {
         "userId": "usr_8b2b2aab-1604-4a91-88c9-db39c42d7c41",
