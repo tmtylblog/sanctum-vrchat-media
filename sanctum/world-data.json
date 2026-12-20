@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T22:36:15.264Z",
+  "generated": "2026-12-20T22:37:25.154Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -3269,6 +3269,10 @@
         "displayName": "N10A"
       },
       {
+        "userId": "usr_a34bc6c5-6d7e-40a4-8327-8ffb2b83f993",
+        "displayName": "nano-chann"
+      },
+      {
         "userId": "usr_93c3e0cf-14f6-478f-a021-3506482ff3c0",
         "displayName": "NekoTiki"
       },
@@ -3777,6 +3781,10 @@
         "displayName": "N10A"
       },
       {
+        "userId": "usr_a34bc6c5-6d7e-40a4-8327-8ffb2b83f993",
+        "displayName": "nano-chann"
+      },
+      {
         "userId": "usr_93c3e0cf-14f6-478f-a021-3506482ff3c0",
         "displayName": "NekoTiki"
       },
@@ -4281,6 +4289,10 @@
       {
         "userId": "usr_5a98edcd-9632-465b-b2f9-e339b5dbba3e",
         "displayName": "N10A"
+      },
+      {
+        "userId": "usr_a34bc6c5-6d7e-40a4-8327-8ffb2b83f993",
+        "displayName": "nano-chann"
       },
       {
         "userId": "usr_93c3e0cf-14f6-478f-a021-3506482ff3c0",
@@ -5107,6 +5119,10 @@
         "displayName": "N10A"
       },
       {
+        "userId": "usr_a34bc6c5-6d7e-40a4-8327-8ffb2b83f993",
+        "displayName": "nano-chann"
+      },
+      {
         "userId": "usr_93c3e0cf-14f6-478f-a021-3506482ff3c0",
         "displayName": "NekoTiki"
       },
@@ -5611,6 +5627,10 @@
       {
         "userId": "usr_5a98edcd-9632-465b-b2f9-e339b5dbba3e",
         "displayName": "N10A"
+      },
+      {
+        "userId": "usr_a34bc6c5-6d7e-40a4-8327-8ffb2b83f993",
+        "displayName": "nano-chann"
       },
       {
         "userId": "usr_93c3e0cf-14f6-478f-a021-3506482ff3c0",
