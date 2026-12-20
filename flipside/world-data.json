@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T17:45:39.248Z",
+  "generated": "2026-12-20T03:19:30.646Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -187,6 +187,10 @@
       {
         "userId": "usr_66f36b66-0917-4180-b2ee-fb285f530a84",
         "displayName": "-Wattson-"
+      },
+      {
+        "userId": "usr_7f378077-442b-426b-a8f1-f4fd147e555e",
+        "displayName": "-はな茶-"
       },
       {
         "userId": "usr_4b89b2b6-6f44-4142-9a26-086e29d7e8dd",
@@ -2245,6 +2249,10 @@
         "displayName": "-Tachyon-"
       },
       {
+        "userId": "usr_7f378077-442b-426b-a8f1-f4fd147e555e",
+        "displayName": "-はな茶-"
+      },
+      {
         "userId": "usr_0a244393-8003-4f76-822c-da59dbcaabc0",
         "displayName": "【data】"
       },
@@ -2749,6 +2757,10 @@
         "displayName": "-Tachyon-"
       },
       {
+        "userId": "usr_7f378077-442b-426b-a8f1-f4fd147e555e",
+        "displayName": "-はな茶-"
+      },
+      {
         "userId": "usr_0a244393-8003-4f76-822c-da59dbcaabc0",
         "displayName": "【data】"
       },
@@ -3249,6 +3261,10 @@
       {
         "userId": "usr_f70a6510-ae4a-40d5-80b3-54cf1e4b0737",
         "displayName": "-Tachyon-"
+      },
+      {
+        "userId": "usr_7f378077-442b-426b-a8f1-f4fd147e555e",
+        "displayName": "-はな茶-"
       },
       {
         "userId": "usr_0a244393-8003-4f76-822c-da59dbcaabc0",
@@ -4071,6 +4087,10 @@
         "displayName": "-Tachyon-"
       },
       {
+        "userId": "usr_7f378077-442b-426b-a8f1-f4fd147e555e",
+        "displayName": "-はな茶-"
+      },
+      {
         "userId": "usr_0a244393-8003-4f76-822c-da59dbcaabc0",
         "displayName": "【data】"
       },
@@ -4571,6 +4591,10 @@
       {
         "userId": "usr_f70a6510-ae4a-40d5-80b3-54cf1e4b0737",
         "displayName": "-Tachyon-"
+      },
+      {
+        "userId": "usr_7f378077-442b-426b-a8f1-f4fd147e555e",
+        "displayName": "-はな茶-"
       },
       {
         "userId": "usr_0a244393-8003-4f76-822c-da59dbcaabc0",
