@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T18:01:06.877Z",
-  "revision": 1797876066,
+  "generatedAt": "2026-12-21T18:45:08.499Z",
+  "revision": 1797878708,
   "hash": {
     "saltVersion": "default"
   },
@@ -45,10 +45,12 @@
       "9f9e2df5ad8197ba",
       "b9eb58e22fdad22f",
       "c50567f55cce0de5",
+      "d1caf5c576d206ba",
       "f54e64ea831f2bc9"
     ],
     "Dancer": [
-      "735a8d46c9aed90c"
+      "735a8d46c9aed90c",
+      "d1caf5c576d206ba"
     ],
     "Traveler": [
       "0113c57b742b2d33",
@@ -724,6 +726,7 @@
       "5577ed6a33687434",
       "5c151ec94f023c33",
       "6a19c1b50b292d4a",
+      "8bcd5bc27438f567",
       "8bf7da15e695e114",
       "906f2f0b34d04613",
       "cc1f82cbcd2fc0d5",
@@ -731,7 +734,8 @@
       "fb7192c8cae02a19"
     ],
     "Dancer": [
-      "2152f9fb6fe55731"
+      "2152f9fb6fe55731",
+      "8bcd5bc27438f567"
     ],
     "Traveler": [
       "0074986afa2fd9e2",
@@ -1379,7 +1383,8 @@
     "Performer": [
       "AcChosen",
       "Nyan-Cyan",
-      "Slothcast"
+      "Slothcast",
+      "xKittyVR"
     ]
   },
   "supporterNames": {
@@ -1455,6 +1460,7 @@
       "Vesturo",
       "witherdWhisper",
       "Xee Xee",
+      "xKittyVR",
       "Xyare",
       "おきらくモウモウ",
       "おさめなルナ",
@@ -1908,6 +1914,7 @@
       "ce47d6e1170b0975",
       "d064fc6f8fc20c19",
       "d145aaa084cd3c9a",
+      "d1caf5c576d206ba",
       "d956110aa025adc1",
       "d9fff65eb971c3ec",
       "de70f200a8b8bdeb",
@@ -2646,6 +2653,7 @@
       "89ab2b704e1ba528",
       "89b711d43ed73ee6",
       "8a5529439bd43538",
+      "8bcd5bc27438f567",
       "8bf7da15e695e114",
       "906f2f0b34d04613",
       "93b65f887acbc900",
