@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T22:37:47.617Z",
-  "revision": 1797806267,
+  "generatedAt": "2026-12-21T00:47:41.165Z",
+  "revision": 1797814061,
   "hash": {
     "saltVersion": "default"
   },
@@ -46,7 +46,6 @@
       "972db289ead792b1",
       "9f9e2df5ad8197ba",
       "b9eb58e22fdad22f",
-      "c3d9025e5652ac19",
       "c50567f55cce0de5",
       "eeec8546669f400e",
       "f54e64ea831f2bc9"
@@ -735,7 +734,6 @@
       "8a5529439bd43538",
       "8bf7da15e695e114",
       "906f2f0b34d04613",
-      "b6f4f136c83d2ca4",
       "cc1f82cbcd2fc0d5",
       "f84663436399102d",
       "fb7192c8cae02a19"
@@ -1393,7 +1391,6 @@
       "Classyham",
       "furedy",
       "Nyan-Cyan",
-      "ＰＲＯＸＹ",
       "Sir Rose",
       "Slothcast"
     ]
