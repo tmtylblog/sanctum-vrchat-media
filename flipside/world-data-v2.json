@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T00:47:41.165Z",
-  "revision": 1797814061,
+  "generatedAt": "2026-12-21T00:48:13.422Z",
+  "revision": 1797814093,
   "hash": {
     "saltVersion": "default"
   },
@@ -40,14 +40,12 @@
       "23b5f26a33d7c5a9",
       "39279b523df9a875",
       "54d93bc12a80de40",
-      "6c3e4360e0c26b5f",
       "735a8d46c9aed90c",
       "7c29d434d736dced",
       "972db289ead792b1",
       "9f9e2df5ad8197ba",
       "b9eb58e22fdad22f",
       "c50567f55cce0de5",
-      "eeec8546669f400e",
       "f54e64ea831f2bc9"
     ],
     "Dancer": [
@@ -727,11 +725,9 @@
       "2152f9fb6fe55731",
       "36f612964fe9efaa",
       "5577ed6a33687434",
-      "5ac3d1f7eb3f6e99",
       "5c151ec94f023c33",
       "614296bcaaec659d",
       "6a19c1b50b292d4a",
-      "8a5529439bd43538",
       "8bf7da15e695e114",
       "906f2f0b34d04613",
       "cc1f82cbcd2fc0d5",
@@ -1388,10 +1384,8 @@
     ],
     "Performer": [
       "AcChosen",
-      "Classyham",
       "furedy",
       "Nyan-Cyan",
-      "Sir Rose",
       "Slothcast"
     ]
   },
