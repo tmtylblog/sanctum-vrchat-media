@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T18:01:04.706Z",
+  "generated": "2026-12-21T18:45:06.653Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -27,6 +27,10 @@
       {
         "userId": "usr_7023d326-083f-41fe-a3e9-27ea303b50c5",
         "displayName": "Slothcast"
+      },
+      {
+        "userId": "usr_67c21319-555a-4f37-a0cc-bec32fde204e",
+        "displayName": "xKittyVR"
       }
     ],
     "Host": [
@@ -2153,6 +2157,10 @@
       {
         "userId": "usr_3c4a1003-2237-4e1d-be0e-bb71ef6480b0",
         "displayName": "susperia"
+      },
+      {
+        "userId": "usr_67c21319-555a-4f37-a0cc-bec32fde204e",
+        "displayName": "xKittyVR"
       }
     ],
     "World Operator": [
@@ -2197,6 +2205,10 @@
       {
         "userId": "usr_5ec8b436-4c68-4421-a038-ce5788d43502",
         "displayName": "AcChosen"
+      },
+      {
+        "userId": "usr_67c21319-555a-4f37-a0cc-bec32fde204e",
+        "displayName": "xKittyVR"
       }
     ],
     "Supporter": [
@@ -4003,6 +4015,10 @@
       {
         "userId": "usr_edebffaa-9192-450a-a2c9-df85c0afbfe7",
         "displayName": "Xee Xee"
+      },
+      {
+        "userId": "usr_67c21319-555a-4f37-a0cc-bec32fde204e",
+        "displayName": "xKittyVR"
       },
       {
         "userId": "usr_1516ca40-edd5-4a55-aafd-0a9fef9e329d",
