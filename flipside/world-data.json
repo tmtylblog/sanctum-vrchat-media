@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T00:47:39.402Z",
+  "generated": "2026-12-21T00:48:11.262Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -21,20 +21,12 @@
         "displayName": "AcChosen"
       },
       {
-        "userId": "usr_d38b0f31-2265-4cc7-b32d-7d25e698ba1a",
-        "displayName": "Classyham"
-      },
-      {
         "userId": "usr_70cb0794-431f-4a3b-aca2-6ba94221f9cf",
         "displayName": "furedy"
       },
       {
         "userId": "usr_b8c1785e-fea6-4024-b536-c8ade20970aa",
         "displayName": "Nyan-Cyan"
-      },
-      {
-        "userId": "usr_5eaffa64-94bb-45b1-9681-b92d9cfe7ec3",
-        "displayName": "Sir Rose"
       },
       {
         "userId": "usr_7023d326-083f-41fe-a3e9-27ea303b50c5",
@@ -2127,10 +2119,6 @@
         "displayName": "AcChosen"
       },
       {
-        "userId": "usr_d38b0f31-2265-4cc7-b32d-7d25e698ba1a",
-        "displayName": "Classyham"
-      },
-      {
         "userId": "usr_06827b9e-5e46-494a-b26c-926c24dc4420",
         "displayName": "domebot1"
       },
@@ -2165,10 +2153,6 @@
       {
         "userId": "usr_8b2b2aab-1604-4a91-88c9-db39c42d7c41",
         "displayName": "SANCTUM_STUDIO"
-      },
-      {
-        "userId": "usr_5eaffa64-94bb-45b1-9681-b92d9cfe7ec3",
-        "displayName": "Sir Rose"
       },
       {
         "userId": "usr_7023d326-083f-41fe-a3e9-27ea303b50c5",
