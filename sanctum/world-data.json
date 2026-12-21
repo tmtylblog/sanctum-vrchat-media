@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T18:00:38.859Z",
+  "generated": "2026-12-21T18:44:46.498Z",
   "_permissions": {
     "_note": "Two kinds of keys: ACCESS-GATING (Group Owner / Admin / Host / Moderator / Dancer / Staff / World Operator / Traveler / Supporter) — wire interaction points to these. DISPLAY-ONLY (Patron / Performer) — name-wall ingestion, NOT for gating.",
     "Group Owner": "GATING — Community owner — full admin access",
@@ -211,6 +211,10 @@
       {
         "userId": "usr_edebffaa-9192-450a-a2c9-df85c0afbfe7",
         "displayName": "Xee Xee"
+      },
+      {
+        "userId": "usr_67c21319-555a-4f37-a0cc-bec32fde204e",
+        "displayName": "xKittyVR"
       },
       {
         "userId": "usr_1516ca40-edd5-4a55-aafd-0a9fef9e329d",
@@ -2679,6 +2683,10 @@
         "displayName": "Xee Xee"
       },
       {
+        "userId": "usr_67c21319-555a-4f37-a0cc-bec32fde204e",
+        "displayName": "xKittyVR"
+      },
+      {
         "userId": "usr_1516ca40-edd5-4a55-aafd-0a9fef9e329d",
         "displayName": "Xyare"
       },
@@ -2925,6 +2933,10 @@
       {
         "userId": "usr_edebffaa-9192-450a-a2c9-df85c0afbfe7",
         "displayName": "Xee Xee"
+      },
+      {
+        "userId": "usr_67c21319-555a-4f37-a0cc-bec32fde204e",
+        "displayName": "xKittyVR"
       },
       {
         "userId": "usr_1516ca40-edd5-4a55-aafd-0a9fef9e329d",
@@ -4751,6 +4763,10 @@
       {
         "userId": "usr_edebffaa-9192-450a-a2c9-df85c0afbfe7",
         "displayName": "Xee Xee"
+      },
+      {
+        "userId": "usr_67c21319-555a-4f37-a0cc-bec32fde204e",
+        "displayName": "xKittyVR"
       },
       {
         "userId": "usr_1516ca40-edd5-4a55-aafd-0a9fef9e329d",
