@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-23T19:30:50.570Z",
-  "revision": 1798054250,
+  "generatedAt": "2026-12-23T20:42:47.016Z",
+  "revision": 1798058567,
   "hash": {
     "saltVersion": "default"
   },
@@ -45,12 +45,10 @@
       "9f9e2df5ad8197ba",
       "b9eb58e22fdad22f",
       "c50567f55cce0de5",
-      "d1caf5c576d206ba",
       "f54e64ea831f2bc9"
     ],
     "Dancer": [
-      "735a8d46c9aed90c",
-      "d1caf5c576d206ba"
+      "735a8d46c9aed90c"
     ],
     "Traveler": [
       "0113c57b742b2d33",
@@ -729,7 +727,6 @@
       "5577ed6a33687434",
       "5c151ec94f023c33",
       "6a19c1b50b292d4a",
-      "8bcd5bc27438f567",
       "8bf7da15e695e114",
       "906f2f0b34d04613",
       "cc1f82cbcd2fc0d5",
@@ -737,8 +734,7 @@
       "fb7192c8cae02a19"
     ],
     "Dancer": [
-      "2152f9fb6fe55731",
-      "8bcd5bc27438f567"
+      "2152f9fb6fe55731"
     ],
     "Traveler": [
       "0074986afa2fd9e2",
@@ -1389,8 +1385,7 @@
     "Performer": [
       "AcChosen",
       "Nyan-Cyan",
-      "Slothcast",
-      "xKittyVR"
+      "Slothcast"
     ]
   },
   "supporterNames": {
